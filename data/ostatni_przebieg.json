@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-10 16:25:49",
+  "czas_utc": "2026-12-10 18:09:19",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,43 +10,41 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 208,
-      "ze_zdjeciami": 207,
-      "nowe": 106,
-      "analiza_zdjec": 82,
+      "pobrane": 206,
+      "ze_zdjeciami": 205,
+      "nowe": 104,
+      "analiza_zdjec": 85,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/4e5tpy5qsy4t3-PL/image;s=3024x4032"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0y0t31yinetl2-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 161,
       "ze_zdjeciami": 161,
-      "nowe": 7,
-      "analiza_zdjec": 2,
+      "nowe": 2,
+      "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://allegrolokalnie.pl/{'url': 'https:/allegro.pl/oferta/mix-figurki-lego-i-elementy-kask-skrzynia-niekompletne-19144740069', '@type': 'ImageObject', 'contentUrl': 'https:/allegro.pl/oferta/mix-fi"
+      "przyklad_zdjecia": "https://allegro.pl/oferta/mix-figurki-lego-i-elementy-kask-skrzynia-niekompletne-19144740069"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 15,
+  "gemini_dzis": 30,
   "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.vision: Gemini: błąd: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
-    "finder.http: Nie pobrano zdjęcia https://allegrolokalnie.pl/{'url': 'https:/a.allegroimg.com/original/1e194e/76dc82ab44c2b2a8996fc58d3de4', '@type': 'ImageObject', 'contentUrl': 'https:/a.allegroimg.com/original/1e194e/76dc82ab44c2b2: 404 Client Error: Not Found for url: https://allegrolokalnie.pl/o/%7B'url':%20'https:/a.allegroimg.com/original/1e194e/76dc82ab44c2b2a8996fc58d3de4',%20'@type':%20'I",
-    "finder.http: Nie pobrano zdjęcia https://allegrolokalnie.pl/{'url': 'https:/a.allegroimg.com/original/1edd9a/14637adb41b9aadaa83dab110837', '@type': 'ImageObject', 'contentUrl': 'https:/a.allegroimg.com/original/1edd9a/14637adb41b9aa: 404 Client Error: Not Found for url: https://allegrolokalnie.pl/o/%7B'url':%20'https:/a.allegroimg.com/original/1edd9a/14637adb41b9aadaa83dab110837',%20'@type':%20'I"
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)"
   ]
 }
