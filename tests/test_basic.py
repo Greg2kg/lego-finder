@@ -93,3 +93,6 @@ def test_pipeline(monkeypatch, tmp_path):
     # 3. przebieg: nic nowego
     fm.run(cfg)
     assert len(calls["send"]) == 2
+    import json
+    summary = json.loads((tmp_path / "ostatni_przebieg.json").read_text(encoding="utf-8"))
+    assert summary["zrodla"]["olx"]["pobrane"] == 4 and summary["gemini_wywolan"] == 0

@@ -1,5 +1,6 @@
 """Główny przebieg: pobierz ogłoszenia → odfiltruj stare → sprawdź tekst i zdjęcia → powiadom."""
 import argparse
+import json
 import logging
 import sys
 import time
@@ -13,6 +14,18 @@ from .sources import SOURCES
 from .vision import brickognize, gemini
 
 log = logging.getLogger("finder")
+
+
+class _Collector(logging.Handler):
+    """Zbiera ostrzeżenia z przebiegu, żeby zapisać je w data/ostatni_przebieg.json."""
+
+    def __init__(self):
+        super().__init__(logging.WARNING)
+        self.items = []
+
+    def emit(self, record):
+        if len(self.items) < 50:
+            self.items.append(f"{record.name}: {record.getMessage()}"[:400])
 
 
 _REFS = None
@@ -105,6 +118,9 @@ def run(cfg: dict) -> int:
     deadline = time.time() + float(cfg.get("max_czas_przebiegu_min", 8)) * 60
     mix_words = cfg.get("slowa_mix", [])
     sent = 0
+    collector = _Collector()
+    logging.getLogger().addHandler(collector)
+    stats = {}
 
     for name, fetch in SOURCES.items():
         scfg = cfg.get("zrodla", {}).get(name, {})
@@ -115,12 +131,14 @@ def run(cfg: dict) -> int:
         except Exception as e:  # noqa: BLE001
             log.warning("%s: nieoczekiwany błąd: %s", name, e)
             continue
+        stats[name] = {"pobrane": len(listings), "nowe": 0, "trafienia": 0}
         bootstrap = db.source_count(name) == 0
         if bootstrap and listings:
             log.info("%s: pierwszy przebieg – zapisuję ogłoszenia bez analizy zdjęć", name)
 
         new = [l for l in listings if not db.is_seen(l.key)]
         log.info("%s: %d nowych", name, len(new))
+        stats[name]["nowe"] = len(new)
         for listing in new:
             if time.time() > deadline:
                 log.info("Koniec czasu przebiegu – reszta w następnym")
@@ -133,10 +151,25 @@ def run(cfg: dict) -> int:
                 matches += img_matches
             matches = dedupe(matches)
             if matches:
+                stats[name]["trafienia"] += 1
                 if send(s, format_match(listing, matches)):
                     sent += 1
             db.mark_seen(listing, bool(matches), n_imgs)
             db.commit()
+
+    summary = {
+        "czas_utc": time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()),
+        "zrodla": stats,
+        "brickognize_wywolan": int(vcfg.get("brickognize_na_przebieg", 60)) - budget["brickognize"],
+        "gemini_wywolan": int(vcfg.get("gemini_na_przebieg", 15)) - budget["gemini"],
+        "gemini_dzis": db.usage_today("gemini"),
+        "powiadomien": sent,
+        "ostrzezenia": collector.items,
+    }
+    out = (ROOT / cfg.get("plik_bazy", "data/seen.sqlite")).parent / "ostatni_przebieg.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    logging.getLogger().removeHandler(collector)
 
     db.prune(int(cfg.get("trzymaj_historie_dni", 120)))
     db.close()
