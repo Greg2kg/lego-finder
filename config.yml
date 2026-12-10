@@ -1,0 +1,77 @@
+# ==========================================================
+#  USTAWIENIA LEGO FINDERA
+#  Edytujesz w przeglądarce: kliknij ten plik na GitHubie → ikonka ołówka → zmień → "Commit changes".
+#  Linie zaczynające się od # to komentarze (są ignorowane).
+# ==========================================================
+
+plik_elementow: rzadkie_elementy.csv
+plik_bazy: data/seen.sqlite
+
+# Ile maksymalnie minut może trwać jeden przebieg (GitHub uruchamia go co ok. 15 min).
+max_czas_przebiegu_min: 8
+
+# Po ilu dniach zapominać stare ogłoszenia.
+trzymaj_historie_dni: 120
+
+# Zdjęcia analizujemy TYLKO w ogłoszeniach, których tytuł/opis zawiera któreś z tych słów
+# (oszczędza darmowe limity). Wielkość liter i polskie znaki nie mają znaczenia.
+slowa_mix:
+  - mix
+  - miks
+  - kg
+  - kilo
+  - luzem
+  - zestaw klockow
+  - klocki
+  - minifigurki
+  - figurki
+  - ludziki
+  - paka
+  - worek
+  - kolekcja
+  - lot
+  - bulk
+  - konvolut
+  - kiloware
+  - minifiguren
+
+rozpoznawanie:
+  zdjec_na_ogloszenie: 4          # ile pierwszych zdjęć z ogłoszenia sprawdzać
+  brickognize: true
+  brickognize_min_pewnosc: 0.80   # 0–1; wyżej = mniej fałszywych alarmów
+  brickognize_na_przebieg: 60     # maks. zdjęć wysłanych do Brickognize w jednym przebiegu
+  gemini: true                    # działa tylko, gdy dodasz sekret GEMINI_API_KEY
+  gemini_model: gemini-flash-latest
+  gemini_min_pewnosc: 0.70
+  gemini_na_przebieg: 15
+  gemini_dziennie: 200            # bezpiecznie poniżej darmowego limitu dziennego
+  gemini_przerwa_s: 5             # przerwa między zapytaniami (limit na minutę)
+
+zrodla:
+  olx:
+    wlaczone: true
+    limit: 40
+    queries:
+      - lego mix
+      - klocki lego kg
+      - lego luzem
+      - lego minifigurki
+      - lego figurki zestaw
+
+  allegro_lokalnie:
+    wlaczone: true
+    queries:
+      - lego mix
+      - klocki lego kg
+      - lego minifigurki
+
+  ebay:
+    wlaczone: true                # działa tylko, gdy dodasz sekrety EBAY_CLIENT_ID i EBAY_CLIENT_SECRET
+    limit: 50
+    marketplaces: [EBAY_PL, EBAY_DE]
+    queries:
+      - lego mix
+      - lego konvolut
+      - lego kiloware
+      - lego minifiguren konvolut
+      - lego bulk lot

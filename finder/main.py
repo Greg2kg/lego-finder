@@ -1,0 +1,131 @@
+"""Główny przebieg: pobierz ogłoszenia → odfiltruj stare → sprawdź tekst i zdjęcia → powiadom."""
+import argparse
+import logging
+import sys
+import time
+
+from .catalog import id_lookup, load_catalog, looks_like_mix, text_matches
+from .config import ROOT, load_config
+from .db import DB
+from .http import download_image, session
+from .notify import format_match, send
+from .sources import SOURCES
+from .vision import brickognize, gemini
+
+log = logging.getLogger("finder")
+
+
+def analyze_images(s, listing, cfg, elements, lookup, db, budget) -> tuple:
+    vcfg = cfg.get("rozpoznawanie", {})
+    max_imgs = int(vcfg.get("zdjec_na_ogloszenie", 4))
+    images = []
+    for url in listing.images[:max_imgs]:
+        data, mime = download_image(s, url)
+        if data:
+            images.append((data, mime, url))
+    matches = []
+
+    if vcfg.get("brickognize", True):
+        for data, mime, url in images:
+            if budget["brickognize"] <= 0:
+                break
+            budget["brickognize"] -= 1
+            db.add_usage("brickognize")
+            matches += brickognize(s, data, mime, lookup, float(vcfg.get("brickognize_min_pewnosc", 0.8)), url)
+            time.sleep(0.5)
+
+    gem_day = int(vcfg.get("gemini_dziennie", 200))
+    if (
+        not matches
+        and vcfg.get("gemini", True)
+        and images
+        and budget["gemini"] > 0
+        and db.usage_today("gemini") < gem_day
+    ):
+        budget["gemini"] -= 1
+        db.add_usage("gemini")
+        matches += gemini(
+            s, images, elements, vcfg.get("gemini_model", "gemini-flash-latest"),
+            float(vcfg.get("gemini_min_pewnosc", 0.7)),
+        )
+        time.sleep(float(vcfg.get("gemini_przerwa_s", 5)))
+    return matches, len(images)
+
+
+def dedupe(matches: list) -> list:
+    best = {}
+    for m in matches:
+        k = m.element_id or m.element_name
+        if k not in best or m.confidence > best[k].confidence:
+            best[k] = m
+    return list(best.values())
+
+
+def run(cfg: dict) -> int:
+    s = session()
+    elements = load_catalog(ROOT / cfg.get("plik_elementow", "rzadkie_elementy.csv"))
+    lookup = id_lookup(elements)
+    log.info("Wczytano %d rzadkich elementów", len(elements))
+    db = DB(ROOT / cfg.get("plik_bazy", "data/seen.sqlite"))
+
+    vcfg = cfg.get("rozpoznawanie", {})
+    budget = {
+        "brickognize": int(vcfg.get("brickognize_na_przebieg", 60)),
+        "gemini": int(vcfg.get("gemini_na_przebieg", 15)),
+    }
+    deadline = time.time() + float(cfg.get("max_czas_przebiegu_min", 8)) * 60
+    mix_words = cfg.get("slowa_mix", [])
+    sent = 0
+
+    for name, fetch in SOURCES.items():
+        scfg = cfg.get("zrodla", {}).get(name, {})
+        if not scfg.get("wlaczone", False):
+            continue
+        try:
+            listings = fetch(s, scfg)
+        except Exception as e:  # noqa: BLE001
+            log.warning("%s: nieoczekiwany błąd: %s", name, e)
+            continue
+        bootstrap = db.source_count(name) == 0
+        if bootstrap and listings:
+            log.info("%s: pierwszy przebieg – zapisuję ogłoszenia bez analizy zdjęć", name)
+
+        new = [l for l in listings if not db.is_seen(l.key)]
+        log.info("%s: %d nowych", name, len(new))
+        for listing in new:
+            if time.time() > deadline:
+                log.info("Koniec czasu przebiegu – reszta w następnym")
+                break
+            full_text = f"{listing.title}\n{listing.description}"
+            matches = text_matches(full_text, elements)
+            n_imgs = 0
+            if not bootstrap and not matches and listing.images and looks_like_mix(full_text, mix_words):
+                img_matches, n_imgs = analyze_images(s, listing, cfg, elements, lookup, db, budget)
+                matches += img_matches
+            matches = dedupe(matches)
+            if matches:
+                if send(s, format_match(listing, matches)):
+                    sent += 1
+            db.mark_seen(listing, bool(matches), n_imgs)
+            db.commit()
+
+    db.prune(int(cfg.get("trzymaj_historie_dni", 120)))
+    db.close()
+    log.info("Gotowe. Wysłano powiadomień: %d. Zużycie: %s", sent, budget)
+    return 0
+
+
+def main(argv=None):
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    p = argparse.ArgumentParser()
+    p.add_argument("--test-telegram", action="store_true", help="wyślij wiadomość testową i zakończ")
+    args = p.parse_args(argv)
+    cfg = load_config()
+    if args.test_telegram:
+        ok = send(session(), "✅ Lego Finder działa – to jest wiadomość testowa.")
+        return 0 if ok else 1
+    return run(cfg)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
