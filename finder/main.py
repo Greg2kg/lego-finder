@@ -15,6 +15,32 @@ from .vision import brickognize, gemini
 log = logging.getLogger("finder")
 
 
+_REFS = None
+
+
+def load_refs(s, elements, limit: int) -> list:
+    """Zdjęcia wzorcowe z kolumny `zdjecie` (plik w repo albo adres URL). Wczytywane raz na przebieg."""
+    global _REFS
+    if _REFS is not None:
+        return _REFS
+    _REFS = []
+    for el in elements:
+        for src in el.ref_images:
+            if len(_REFS) >= limit:
+                return _REFS
+            if src.startswith("http"):
+                data, mime = download_image(s, src)
+            else:
+                path = ROOT / src
+                data = path.read_bytes() if path.is_file() else None
+                mime = "image/png" if src.lower().endswith(".png") else "image/jpeg"
+            if data:
+                _REFS.append((el, data, mime))
+            else:
+                log.warning("Nie wczytano zdjęcia wzorcowego %s (%s)", src, el.name)
+    return _REFS
+
+
 def analyze_images(s, listing, cfg, elements, lookup, db, budget) -> tuple:
     vcfg = cfg.get("rozpoznawanie", {})
     max_imgs = int(vcfg.get("zdjec_na_ogloszenie", 4))
@@ -47,6 +73,7 @@ def analyze_images(s, listing, cfg, elements, lookup, db, budget) -> tuple:
         matches += gemini(
             s, images, elements, vcfg.get("gemini_model", "gemini-flash-latest"),
             float(vcfg.get("gemini_min_pewnosc", 0.7)),
+            load_refs(s, elements, int(vcfg.get("gemini_max_wzorcow", 10))),
         )
         time.sleep(float(vcfg.get("gemini_przerwa_s", 5)))
     return matches, len(images)
@@ -62,6 +89,8 @@ def dedupe(matches: list) -> list:
 
 
 def run(cfg: dict) -> int:
+    global _REFS
+    _REFS = None
     s = session()
     elements = load_catalog(ROOT / cfg.get("plik_elementow", "rzadkie_elementy.csv"))
     lookup = id_lookup(elements)

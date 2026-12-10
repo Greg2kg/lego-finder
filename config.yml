@@ -46,6 +46,7 @@ rozpoznawanie:
   gemini_na_przebieg: 15
   gemini_dziennie: 200            # bezpiecznie poniżej darmowego limitu dziennego
   gemini_przerwa_s: 5             # przerwa między zapytaniami (limit na minutę)
+  gemini_max_wzorcow: 10          # ile zdjęć wzorcowych (kolumna `zdjecie` w CSV) dołączać do zapytania
 
 zrodla:
   olx:

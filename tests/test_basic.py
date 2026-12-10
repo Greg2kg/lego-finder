@@ -70,7 +70,7 @@ def test_pipeline(monkeypatch, tmp_path):
     monkeypatch.setattr(fm, "download_image", lambda s, u: (b"x", "image/jpeg"))
     monkeypatch.setattr(fm, "brickognize", lambda *a: [])
 
-    def fake_gemini(s, imgs, els, model, conf):
+    def fake_gemini(s, imgs, els, model, conf, refs=()):
         from finder.models import Match
         calls["gem"] += 1
         return [Match("", "Mr. Gold (złota figurka)", "gemini", 0.9, "złota figurka")]
@@ -79,6 +79,9 @@ def test_pipeline(monkeypatch, tmp_path):
     monkeypatch.setattr(fm.time, "sleep", lambda x: None)
     cfg = fm.load_config()
     cfg["plik_bazy"] = str(tmp_path / "s.sqlite")
+    csv = tmp_path / "e.csv"
+    csv.write_text("id,nazwa,slowa_kluczowe,zdjecie\n,Mr. Gold (złota figurka),mr gold,http://wzorzec\n", encoding="utf-8")
+    cfg["plik_elementow"] = str(csv)
     cfg["zrodla"] = {"olx": {"wlaczone": True}}
     # 1. przebieg: start bazy - tylko dopasowania tekstowe
     fm.run(cfg)

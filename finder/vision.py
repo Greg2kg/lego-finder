@@ -47,6 +47,8 @@ def _gemini_prompt(elements: list) -> str:
             desc += f", kolor: {el.color}"
         if el.type:
             desc += f", typ: {el.type}"
+        if el.notes:
+            desc += f" ({el.notes})"
         lines.append(f"- id={el.id or el.name}: {desc}")
     return (
         "Jesteś ekspertem od klocków LEGO. Na zdjęciu jest ogłoszenie sprzedaży (często mieszanka klocków "
@@ -58,14 +60,25 @@ def _gemini_prompt(elements: list) -> str:
     )
 
 
-def gemini(s, images: list, elements: list, model: str, min_conf: float) -> list:
-    """images: lista (bajty, mime, url). Jedno zapytanie na ogłoszenie (wszystkie zdjęcia naraz)."""
+def _img(data: bytes, mime: str) -> dict:
+    return {"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}}
+
+
+def gemini(s, images: list, elements: list, model: str, min_conf: float, refs: list = ()) -> list:
+    """images: lista (bajty, mime, url) z ogłoszenia; refs: lista (element, bajty, mime) – zdjęcia wzorcowe.
+    Jedno zapytanie na ogłoszenie (wszystkie zdjęcia naraz)."""
     key = secret("GEMINI_API_KEY")
     if not key or not images or not elements:
         return []
     parts = [{"text": _gemini_prompt(elements)}]
+    if refs:
+        parts.append({"text": "\nZDJĘCIA WZORCOWE (tak wyglądają szukane elementy):"})
+        for el, data, mime in refs:
+            parts.append({"text": f"Wzorzec id={el.id or el.name}:"})
+            parts.append(_img(data, mime))
+    parts.append({"text": "\nZDJĘCIA Z OGŁOSZENIA DO SPRAWDZENIA:"})
     for data, mime, _ in images:
-        parts.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}})
+        parts.append(_img(data, mime))
     body = {
         "contents": [{"parts": parts}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},

@@ -1,3 +1,4 @@
-id,nazwa,typ,kolor,slowa_kluczowe,uwagi,aktywny
-sw0002,PRZYKŁAD - zamień na swój element,minifig,,przyklad do usuniecia,Numer z BrickLink (np. sw0002) - pozwala rozpoznać figurkę ze zdjęcia,nie
-,Mr. Gold (złota figurka),minifig,złoty,mr gold|mr. gold|zloty ludzik|złota figurka,Bez numeru - szukamy tylko po słowach i przez Gemini,tak
+id,nazwa,typ,kolor,slowa_kluczowe,zdjecie,uwagi,aktywny
+3626pb2345|3626cpb2345,"Głowa dwustronna: czarne brwi, broda / maska oddechowa (Reddish Brown, 2019)",part,Reddish Brown (ciemnobrązowa),,https://img.bricklink.com/ItemImage/PN/88/3626pb2345.png,"Strona 1: broda i bokobrody. Strona 2: szara maska oddechowa z beżowymi paskami. BrickLink: Minifigure, Head Dual Sided Black Eyebrows, Beard, Closed...",tak
+33648c01pb03,"Kask pilota Rebelii (SW) z żółtym przezroczystym wizjerem i szarymi napisami Aurebesh (biały, 2019)",part,White (biały),rebel pilot helmet|kask pilota rebelii|helm pilota rebelii,wzorce/33648c01pb03.jpg|https://img.bricklink.com/ItemImage/PN/1/33648c01pb03.png,"Czerwony znak Rebelii z przodu, niebieskoszare pasy, żółty wizjer. BrickLink: Minifigure, Headgear Helmet SW Rebel Pilot Raised Front with Trans-Yellow Visor and Dark Bluish Gray Alien Letters Pattern",tak
+3626pb1111|3626cpb1111,"Głowa dwustronna Kanan Jarrus (Nougat)",part,Nougat (jasnobeżowa),kanan jarrus|kanan,https://img.bricklink.com/ItemImage/PN/28/3626pb1111.png,"Czarne brwi i bródka; strona 1 uśmiech, strona 2 poważna mina",tak

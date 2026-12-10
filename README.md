@@ -89,17 +89,19 @@ Kolumny:
 
 | Kolumna | Co wpisać | Przykład |
 |---|---|---|
-| `id` | numer z **BrickLink** (figurki np. `sw0002`, elementy np. `973pb1234c01`). Dzięki niemu rozpoznawanie zdjęć wie, czego szukać. Można zostawić puste. | `sw0002` |
+| `id` | numer z **BrickLink** (figurki np. `sw0002`, elementy np. `3626pb1111`). Numer alternatywny dopisz po `\|`. Dzięki niemu rozpoznawanie zdjęć wie, czego szukać. Można zostawić puste. | `3626pb1111\|3626cpb1111` |
 | `nazwa` | Twoja nazwa – pojawi się w powiadomieniu i jest podpowiedzią dla Gemini | `Boba Fett z Cloud City` |
 | `typ` | `minifig` albo `part` | `minifig` |
 | `kolor` | kolor (podpowiedź dla Gemini) | `złoty` |
 | `slowa_kluczowe` | słowa szukane w tytule/opisie, oddzielone znakiem `\|` | `boba fett\|cloud city` |
-| `uwagi` | dla Ciebie, program to ignoruje | |
+| `zdjecie` | zdjęcie wzorcowe dla Gemini: plik wgrany do folderu `wzorce/` albo adres obrazka z BrickLinka; kilka oddziel `\|` | `wzorce/kask.jpg` |
+| `uwagi` | opis wyglądu – dobrze go wypełnić, bo też trafia do Gemini | |
 | `aktywny` | `tak` / `nie` – pozwala chwilowo wyłączyć wiersz | `tak` |
 
 Wskazówki:
 - Numer BrickLink znajdziesz, wyszukując element na <https://www.bricklink.com> – stoi przy nazwie (np. *Item No: sw0002*).
 - Gdy wkleisz w treść słowa zbyt ogólne (np. `figurka`), dostaniesz dużo fałszywych alarmów.
+- Zdjęcie wzorcowe dodasz tak: wejdź do folderu `wzorce` → **Add file → Upload files** → wgraj zdjęcie, a jego ścieżkę (np. `wzorce/kask.jpg`) wpisz w kolumnie `zdjecie`.
 - Każdy wiersz trafia do zapytania Gemini – przy bardzo długiej liście (setki pozycji) rozpoznawanie może być mniej dokładne.
 
 ## Ustawienia: `config.yml`
