@@ -1,0 +1,31 @@
+{
+  "czas_utc": "2026-12-10 13:14:19",
+  "zrodla": {
+    "ebay": {
+      "pobrane": 0,
+      "nowe": 0,
+      "trafienia": 0
+    },
+    "olx": {
+      "pobrane": 0,
+      "nowe": 0,
+      "trafienia": 0
+    },
+    "allegro_lokalnie": {
+      "pobrane": 161,
+      "nowe": 161,
+      "trafienia": 0
+    }
+  },
+  "brickognize_wywolan": 0,
+  "gemini_wywolan": 0,
+  "gemini_dzis": 0,
+  "powiadomien": 0,
+  "ostrzezenia": [
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego mix': 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+mix&sort_by=created_at%3Adesc",
+    "finder.sources.olx: OLX: błąd dla zapytania 'klocki lego kg': 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=klocki+lego+kg&sort_by=created_at%3Adesc",
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego luzem': 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+luzem&sort_by=created_at%3Adesc",
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego minifigurki': 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+minifigurki&sort_by=created_at%3Adesc",
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego figurki zestaw': 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+figurki+zestaw&sort_by=created_at%3Adesc"
+  ]
+}
