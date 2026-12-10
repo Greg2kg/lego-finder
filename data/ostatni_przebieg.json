@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-10 21:17:39",
+  "czas_utc": "2026-12-10 22:39:55",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,27 +10,31 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 220,
-      "ze_zdjeciami": 218,
-      "nowe": 94,
-      "analiza_zdjec": 67,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0apgf7f5r9lb2-PL/image;s=1000x1000"
+      "pobrane": 217,
+      "ze_zdjeciami": 214,
+      "nowe": 83,
+      "analiza_zdjec": 60,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/okq60k8xdis03-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 159,
-      "ze_zdjeciami": 159,
-      "nowe": 1,
-      "analiza_zdjec": 1,
+      "pobrane": 161,
+      "ze_zdjeciami": 161,
+      "nowe": 20,
+      "analiza_zdjec": 3,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 60,
-  "powiadomien": 0,
+  "gemini_dzis": 75,
+  "powiadomien": 1,
   "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
