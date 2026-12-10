@@ -5,6 +5,7 @@ po prostu zwraca 0 ogłoszeń, a w logu pojawia się ostrzeżenie – reszta dzi
 """
 import json
 import logging
+import re
 from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
@@ -52,6 +53,11 @@ def _from_links(soup) -> list:
     return found
 
 
+def _big(url: str) -> str:
+    # Miniatury Allegro: https://a.allegroimg.com/s180/... -> wersja 1024 px
+    return re.sub(r"(allegroimg\.com/)s\d+/", r"\1s1024/", url)
+
+
 def fetch(s, cfg: dict) -> list:
     out = {}
     for query in cfg.get("queries", []):
@@ -77,7 +83,7 @@ def fetch(s, cfg: dict) -> list:
                 title=title.strip(),
                 url=full,
                 price=price,
-                images=[urljoin(BASE, i) for i in imgs if i and not i.startswith("data:")],
+                images=[_big(urljoin(BASE, i)) for i in imgs if i and not i.startswith("data:")],
             )
     log.info("Allegro Lokalnie: %d ogłoszeń", len(out))
     return list(out.values())

@@ -1,4 +1,8 @@
+import logging
+
 import requests
+
+log = logging.getLogger(__name__)
 
 BROWSER_HEADERS = {
     "User-Agent": (
@@ -20,11 +24,13 @@ def download_image(s: requests.Session, url: str, max_bytes: int = 6_000_000):
     try:
         r = s.get(url, timeout=20)
         r.raise_for_status()
-        if len(r.content) > max_bytes:
+        if len(r.content) > max_bytes or len(r.content) < 500:
+            log.warning("Zdjęcie pominięte (rozmiar %d B): %s", len(r.content), url[:200])
             return None, None
         mime = r.headers.get("Content-Type", "image/jpeg").split(";")[0].strip()
         if not mime.startswith("image/"):
             mime = "image/jpeg"
         return r.content, mime
-    except requests.RequestException:
+    except requests.RequestException as e:
+        log.warning("Nie pobrano zdjęcia %s: %s", url[:200], e)
         return None, None

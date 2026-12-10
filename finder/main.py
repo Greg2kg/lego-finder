@@ -132,7 +132,8 @@ def run(cfg: dict) -> int:
             log.warning("%s: nieoczekiwany błąd: %s", name, e)
             continue
         stats[name] = {"pobrane": len(listings), "ze_zdjeciami": sum(1 for l in listings if l.images),
-                       "nowe": 0, "analiza_zdjec": 0, "trafienia": 0}
+                       "nowe": 0, "analiza_zdjec": 0, "trafienia": 0,
+                       "przyklad_zdjecia": next((l.images[0] for l in listings if l.images), "")[:200]}
         bootstrap = db.source_count(name) == 0
         if bootstrap and listings:
             log.info("%s: pierwszy przebieg – zapisuję ogłoszenia bez analizy zdjęć", name)
