@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-10 19:53:58",
+  "czas_utc": "2026-12-10 21:17:39",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,28 +10,27 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 212,
-      "ze_zdjeciami": 211,
-      "nowe": 102,
-      "analiza_zdjec": 83,
+      "pobrane": 220,
+      "ze_zdjeciami": 218,
+      "nowe": 94,
+      "analiza_zdjec": 67,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/06nli2pvtw0p3-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0apgf7f5r9lb2-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 160,
-      "ze_zdjeciami": 160,
-      "nowe": 12,
-      "analiza_zdjec": 0,
+      "pobrane": 159,
+      "ze_zdjeciami": 159,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://allegro.pl/oferta/mix-figurki-lego-i-elementy-kask-skrzynia-niekompletne-19144740069"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 45,
+  "gemini_dzis": 60,
   "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
