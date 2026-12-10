@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-10 18:09:19",
+  "czas_utc": "2026-12-10 19:53:58",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,17 +10,17 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 206,
-      "ze_zdjeciami": 205,
-      "nowe": 104,
-      "analiza_zdjec": 85,
+      "pobrane": 212,
+      "ze_zdjeciami": 211,
+      "nowe": 102,
+      "analiza_zdjec": 83,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0y0t31yinetl2-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/06nli2pvtw0p3-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 161,
-      "ze_zdjeciami": 161,
-      "nowe": 2,
+      "pobrane": 160,
+      "ze_zdjeciami": 160,
+      "nowe": 12,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://allegro.pl/oferta/mix-figurki-lego-i-elementy-kask-skrzynia-niekompletne-19144740069"
@@ -28,14 +28,11 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 30,
+  "gemini_dzis": 45,
   "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
