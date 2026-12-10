@@ -18,7 +18,8 @@ def _strip_html(text: str) -> str:
 
 
 def _photo(link: str) -> str:
-    return link.replace("{width}", "1000").replace("{height}", "1000")
+    link = link.replace("{width}", "1000").replace("{height}", "1000")
+    return re.sub(r";s=\d+x\d+", ";s=1000x1000", link)
 
 
 def fetch(s, cfg: dict) -> list:

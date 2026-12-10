@@ -3,6 +3,7 @@ import base64
 import json
 import logging
 import re
+import time
 
 from .catalog import normalize_id
 from .config import secret
@@ -64,7 +65,7 @@ def _img(data: bytes, mime: str) -> dict:
     return {"inline_data": {"mime_type": mime, "data": base64.b64encode(data).decode()}}
 
 
-def gemini(s, images: list, elements: list, model: str, min_conf: float, refs: list = ()) -> list:
+def gemini(s, images: list, elements: list, model, min_conf: float, refs: list = ()) -> list:
     """images: lista (bajty, mime, url) z ogłoszenia; refs: lista (element, bajty, mime) – zdjęcia wzorcowe.
     Jedno zapytanie na ogłoszenie (wszystkie zdjęcia naraz)."""
     key = secret("GEMINI_API_KEY")
@@ -83,17 +84,34 @@ def gemini(s, images: list, elements: list, model: str, min_conf: float, refs: l
         "contents": [{"parts": parts}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
     }
-    try:
-        r = s.post(GEMINI_URL.format(model=model), json=body, timeout=90, headers={"x-goog-api-key": key})
-        if r.status_code == 429:
-            log.warning("Gemini: wyczerpany darmowy limit (429)")
-            return []
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        m = re.search(r"\{.*\}", text, re.S)
-        result = json.loads(m.group(0) if m else text)
-    except Exception as e:  # noqa: BLE001
-        log.warning("Gemini: błąd: %s", e)
+    models = model if isinstance(model, list) else [model]
+    result = None
+    for m_name in models:
+        for attempt in range(2):
+            try:
+                r = s.post(GEMINI_URL.format(model=m_name), json=body, timeout=90, headers={"x-goog-api-key": key})
+            except Exception as e:  # noqa: BLE001
+                log.warning("Gemini %s: błąd połączenia: %s", m_name, e)
+                break
+            if r.status_code == 429:
+                log.warning("Gemini %s: wyczerpany darmowy limit (429)", m_name)
+                break
+            if r.status_code in (500, 503) and attempt == 0:
+                time.sleep(8)  # przeciążenie po stronie Google – jedna ponowna próba
+                continue
+            if r.status_code != 200:
+                log.warning("Gemini %s: błąd %s", m_name, r.status_code)
+                break
+            try:
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                mm = re.search(r"\{.*\}", text, re.S)
+                result = json.loads(mm.group(0) if mm else text)
+            except Exception as e:  # noqa: BLE001
+                log.warning("Gemini %s: nieczytelna odpowiedź: %s", m_name, e)
+            break
+        if result is not None:
+            break
+    if result is None:
         return []
     by_id = {normalize_id(el.id or el.name): el for el in elements}
     found = []

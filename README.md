@@ -116,5 +116,30 @@ ile zdjęć z ogłoszenia sprawdzać i jak pewne musi być rozpoznanie, żeby wy
 - `Gemini: wyczerpany darmowy limit (429)` – zmniejsz `gemini_dziennie` / `gemini_na_przebieg` w `config.yml`.
 - GitHub uruchamia harmonogram „co 15 min” z opóźnieniem kilku minut, w godzinach szczytu czasem większym.
 
+## Częstsze skany (zalecane): darmowy budzik cron-job.org
+
+GitHub w praktyce uruchamia harmonogram „co 15 min” rzadko – nawet co 1–2 godziny. Żeby skan szedł naprawdę co 15 minut,
+zewnętrzny darmowy serwis może „szturchać” GitHuba:
+
+**A. Token GitHub (tylko do uruchamiania skanu)**
+1. GitHub → Twój awatar → **Settings** → na dole **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+2. Nazwa: `cron lego-finder`, Expiration: **90 dni**.
+3. **Repository access** → *Only select repositories* → `lego-finder`.
+4. **Permissions → Repository permissions → Actions** → *Read and write*. Nic więcej.
+5. **Generate token** i skopiuj go (zaczyna się od `github_pat_`). Nikomu go nie pokazuj.
+
+**B. cron-job.org**
+1. Załóż darmowe konto na <https://cron-job.org> → **Create cronjob**.
+2. URL: `https://api.github.com/repos/Greg2kg/lego-finder/actions/workflows/skan.yml/dispatches`
+3. Harmonogram: **Every 15 minutes**.
+4. Zakładka **Advanced**:
+   - Request method: **POST**
+   - Headers (dodaj trzy):
+     - `Authorization` = `Bearer TWÓJ_TOKEN`
+     - `Accept` = `application/vnd.github+json`
+     - `X-GitHub-Api-Version` = `2022-11-28`
+   - Request body: `{"ref":"main"}`
+5. Zapisz i kliknij **Test run** – odpowiedź `204` oznacza sukces, a w zakładce Actions pojawi się nowy skan.
+
 ## Plan rozwoju
 Vinted, Allegro (oficjalne API), grupy na Facebooku.

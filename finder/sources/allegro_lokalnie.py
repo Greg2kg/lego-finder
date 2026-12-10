@@ -29,10 +29,16 @@ def _from_jsonld(soup) -> list:
             if isinstance(node, dict):
                 if node.get("@type") in ("Product", "Offer") and node.get("url") and node.get("name"):
                     img = node.get("image")
-                    imgs = img if isinstance(img, list) else ([img] if img else [])
+                    raw = img if isinstance(img, list) else ([img] if img else [])
+                    imgs = []
+                    for i in raw:  # obraz bywa tekstem albo obiektem ImageObject
+                        if isinstance(i, dict):
+                            i = i.get("contentUrl") or i.get("url") or ""
+                        if isinstance(i, str) and i:
+                            imgs.append(re.sub(r"^https:/(?!/)", "https://", i))
                     offers = node.get("offers") or {}
                     price = offers.get("price", "") if isinstance(offers, dict) else ""
-                    found.append((node["url"], node["name"], [str(i) for i in imgs], str(price)))
+                    found.append((node["url"], node["name"], imgs, str(price)))
                 stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
             elif isinstance(node, list):
                 stack.extend(node)
@@ -54,8 +60,8 @@ def _from_links(soup) -> list:
 
 
 def _big(url: str) -> str:
-    # Miniatury Allegro: https://a.allegroimg.com/s180/... -> wersja 1024 px
-    return re.sub(r"(allegroimg\.com/)s\d+/", r"\1s1024/", url)
+    # Miniatury Allegro: https://a.allegroimg.com/s180/... -> pełna wersja
+    return re.sub(r"(allegroimg\.com/)s\d+/", r"\1original/", url)
 
 
 def fetch(s, cfg: dict) -> list:

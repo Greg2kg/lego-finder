@@ -84,7 +84,7 @@ def analyze_images(s, listing, cfg, elements, lookup, db, budget) -> tuple:
         budget["gemini"] -= 1
         db.add_usage("gemini")
         matches += gemini(
-            s, images, elements, vcfg.get("gemini_model", "gemini-flash-latest"),
+            s, images, elements, vcfg.get("gemini_model", ["gemini-flash-latest"]),
             float(vcfg.get("gemini_min_pewnosc", 0.7)),
             load_refs(s, elements, int(vcfg.get("gemini_max_wzorcow", 10))),
         )
