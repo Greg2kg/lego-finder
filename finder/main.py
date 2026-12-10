@@ -131,7 +131,8 @@ def run(cfg: dict) -> int:
         except Exception as e:  # noqa: BLE001
             log.warning("%s: nieoczekiwany błąd: %s", name, e)
             continue
-        stats[name] = {"pobrane": len(listings), "nowe": 0, "trafienia": 0}
+        stats[name] = {"pobrane": len(listings), "ze_zdjeciami": sum(1 for l in listings if l.images),
+                       "nowe": 0, "analiza_zdjec": 0, "trafienia": 0}
         bootstrap = db.source_count(name) == 0
         if bootstrap and listings:
             log.info("%s: pierwszy przebieg – zapisuję ogłoszenia bez analizy zdjęć", name)
@@ -148,6 +149,7 @@ def run(cfg: dict) -> int:
             n_imgs = 0
             if not bootstrap and not matches and listing.images and looks_like_mix(full_text, mix_words):
                 img_matches, n_imgs = analyze_images(s, listing, cfg, elements, lookup, db, budget)
+                stats[name]["analiza_zdjec"] += 1
                 matches += img_matches
             matches = dedupe(matches)
             if matches:
