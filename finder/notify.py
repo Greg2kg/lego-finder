@@ -6,7 +6,7 @@ from .config import secret
 
 log = logging.getLogger(__name__)
 
-SOURCE_NAMES = {"ebay": "eBay", "olx": "OLX", "allegro_lokalnie": "Allegro Lokalnie"}
+SOURCE_NAMES = {"ebay": "eBay", "olx": "OLX", "allegro_lokalnie": "Allegro Lokalnie", "vinted": "Vinted"}
 METHOD_NAMES = {"tekst": "📝 opis", "brickognize": "📷 Brickognize", "gemini": "🤖 Gemini"}
 
 

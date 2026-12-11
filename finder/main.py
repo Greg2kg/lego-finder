@@ -157,7 +157,9 @@ def run(cfg: dict) -> int:
                 stats[name]["trafienia"] += 1
                 if send(s, format_match(listing, matches)):
                     sent += 1
-            db.mark_seen(listing, bool(matches), n_imgs)
+            details = "; ".join(f"{m.method}:{m.element_id or m.element_name}:{m.confidence:.2f}:{m.detail}"
+                                for m in matches)
+            db.mark_seen(listing, bool(matches), n_imgs, details)
             db.commit()
 
     summary = {

@@ -41,11 +41,12 @@ rozpoznawanie:
   brickognize_min_pewnosc: 0.80   # 0–1; wyżej = mniej fałszywych alarmów
   brickognize_na_przebieg: 60     # maks. zdjęć wysłanych do Brickognize w jednym przebiegu
   gemini: true                    # działa tylko, gdy dodasz sekret GEMINI_API_KEY
-  gemini_model:                   # próbowane po kolei, gdy poprzedni jest przeciążony
+  gemini_model:                   # próbowane po kolei, gdy poprzedni jest przeciążony lub bez limitu
     - gemini-flash-latest
-    - gemini-flash-lite-latest
     - gemini-2.5-flash
-  gemini_min_pewnosc: 0.70
+    - gemini-flash-lite-latest
+    - gemini-2.5-flash-lite
+  gemini_min_pewnosc: 0.85
   gemini_na_przebieg: 15
   gemini_dziennie: 200            # bezpiecznie poniżej darmowego limitu dziennego
   gemini_przerwa_s: 5             # przerwa między zapytaniami (limit na minutę)
@@ -68,6 +69,16 @@ zrodla:
       - lego mix
       - klocki lego kg
       - lego minifigurki
+
+  vinted:
+    wlaczone: true
+    limit: 48
+    queries:
+      - lego mix
+      - klocki lego
+      - lego minifigurki
+      - lego figurki
+      - lego kg
 
   ebay:
     wlaczone: true                # działa tylko, gdy dodasz sekrety EBAY_CLIENT_ID i EBAY_CLIENT_SECRET

@@ -35,6 +35,9 @@ class DB:
             );
             """
         )
+        cols = [r[1] for r in self.conn.execute("PRAGMA table_info(seen)")]
+        if "details" not in cols:
+            self.conn.execute("ALTER TABLE seen ADD COLUMN details TEXT")
 
     def is_seen(self, key: str) -> bool:
         return self.conn.execute("SELECT 1 FROM seen WHERE key=?", (key,)).fetchone() is not None
@@ -42,11 +45,12 @@ class DB:
     def source_count(self, source: str) -> int:
         return self.conn.execute("SELECT COUNT(*) FROM seen WHERE source=?", (source,)).fetchone()[0]
 
-    def mark_seen(self, listing, matched: bool, analyzed_images: int):
+    def mark_seen(self, listing, matched: bool, analyzed_images: int, details: str = ""):
         self.conn.execute(
-            "INSERT OR IGNORE INTO seen(key, source, title, url, first_seen, matched, analyzed_images) "
-            "VALUES (?,?,?,?,?,?,?)",
-            (listing.key, listing.source, listing.title[:300], listing.url, _now(), int(matched), analyzed_images),
+            "INSERT OR IGNORE INTO seen(key, source, title, url, first_seen, matched, analyzed_images, details) "
+            "VALUES (?,?,?,?,?,?,?,?)",
+            (listing.key, listing.source, listing.title[:300], listing.url, _now(), int(matched),
+             analyzed_images, details[:500]),
         )
 
     def usage_today(self, service: str) -> int:

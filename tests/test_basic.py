@@ -96,3 +96,23 @@ def test_pipeline(monkeypatch, tmp_path):
     import json
     summary = json.loads((tmp_path / "ostatni_przebieg.json").read_text(encoding="utf-8"))
     assert summary["zrodla"]["olx"]["pobrane"] == 4 and summary["gemini_wywolan"] == 0
+
+
+def test_vinted_parse():
+    from finder.sources import vinted
+
+    class R:
+        def __init__(self, data=None): self.data = data
+        def raise_for_status(self): pass
+        def json(self): return self.data
+
+    class S:
+        def get(self, url, **kw):
+            if "api" not in url:
+                return R()
+            return R({"items": [{"id": 5, "title": "Lego mix", "url": "https://www.vinted.pl/items/5-lego",
+                                 "price": {"amount": "20.0", "currency_code": "PLN"},
+                                 "photo": {"url": "a.jpg", "full_size_url": "b.jpg"}}]})
+
+    out = vinted.fetch(S(), {"queries": ["lego mix", "lego"]})
+    assert len(out) == 1 and out[0].price == "20.0 PLN" and out[0].images == ["b.jpg"]

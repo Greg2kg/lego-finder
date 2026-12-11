@@ -54,7 +54,9 @@ def _gemini_prompt(elements: list) -> str:
     return (
         "Jesteś ekspertem od klocków LEGO. Na zdjęciu jest ogłoszenie sprzedaży (często mieszanka klocków "
         "i minifigurek). Sprawdź, czy na zdjęciu WIDAĆ któryś z poniższych rzadkich elementów. "
-        "Bądź ostrożny: zgłaszaj tylko to, co rzeczywiście widać.\n\n"
+        "Bądź BARDZO ostrożny: zgłaszaj element tylko wtedy, gdy wyraźnie widać jego charakterystyczny "
+        "nadruk i kolor zgodny z opisem i zdjęciem wzorcowym. Podobny element (np. inny kask pilota, inna głowa "
+        "z brodą) to NIE jest trafienie. Fałszywy alarm jest gorszy niż przeoczenie.\n\n"
         + "\n".join(lines)
         + '\n\nOdpowiedz wyłącznie JSON-em: {"found": [{"id": "...", "confidence": 0.0-1.0, "reason": "krótko po polsku"}]}. '
         'Jeśli nic nie pasuje: {"found": []}.'
@@ -94,7 +96,7 @@ def gemini(s, images: list, elements: list, model, min_conf: float, refs: list =
                 log.warning("Gemini %s: błąd połączenia: %s", m_name, e)
                 break
             if r.status_code == 429:
-                log.warning("Gemini %s: wyczerpany darmowy limit (429)", m_name)
+                log.info("Gemini %s: limit wyczerpany (429) – próbuję następny model", m_name)
                 break
             if r.status_code in (500, 503) and attempt == 0:
                 time.sleep(8)  # przeciążenie po stronie Google – jedna ponowna próba

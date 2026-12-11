@@ -1,6 +1,6 @@
 # 🧱 Lego Finder
 
-Automat, który co ok. 15 minut przegląda nowe ogłoszenia z mixami Lego (OLX, Allegro Lokalnie, eBay),
+Automat, który co ok. 15 minut przegląda nowe ogłoszenia z mixami Lego (OLX, Allegro Lokalnie, Vinted, eBay),
 szuka w nich **Twoich rzadkich elementów** i od razu wysyła powiadomienie na **Telegram**.
 
 Wszystko działa za darmo: na serwerach GitHuba (GitHub Actions), bez Twojego komputera.
@@ -112,6 +112,7 @@ ile zdjęć z ogłoszenia sprawdzać i jak pewne musi być rozpoznanie, żeby wy
 ## Gdy coś nie działa
 
 - **Actions** → kliknij ostatni przebieg → **skan** → **Skanowanie**: tu widać log (ile ogłoszeń, błędy).
+- `Vinted: ...` z błędem 403 – Vinted blokuje serwery GitHuba; wyłącz go w `config.yml` (`wlaczone: false`).
 - `Allegro Lokalnie: nie znaleziono ogłoszeń` – serwis zmienił stronę albo blokuje serwery GitHuba. Reszta działa dalej.
 - `Gemini: wyczerpany darmowy limit (429)` – zmniejsz `gemini_dziennie` / `gemini_na_przebieg` w `config.yml`.
 - GitHub uruchamia harmonogram „co 15 min” z opóźnieniem kilku minut, w godzinach szczytu czasem większym.
@@ -142,4 +143,4 @@ zewnętrzny darmowy serwis może „szturchać” GitHuba:
 5. Zapisz i kliknij **Test run** – odpowiedź `204` oznacza sukces, a w zakładce Actions pojawi się nowy skan.
 
 ## Plan rozwoju
-Vinted, Allegro (oficjalne API), grupy na Facebooku.
+Allegro (oficjalne API), grupy na Facebooku.
