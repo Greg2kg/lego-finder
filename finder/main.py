@@ -92,6 +92,18 @@ def analyze_images(s, listing, cfg, elements, lookup, db, budget) -> tuple:
     return matches, len(images)
 
 
+def should_analyze(title: str, full_text: str, cfg: dict) -> bool:
+    """Marek szuka elementów Star Wars: pomijamy inne serie, analizujemy mixy, figurki i Star Wars."""
+    star_wars = looks_like_mix(full_text, cfg.get("slowa_star_wars", []))
+    if not star_wars and looks_like_mix(title, cfg.get("inne_serie", [])):
+        return False
+    return (
+        looks_like_mix(title, cfg.get("slowa_star_wars", []))
+        or looks_like_mix(title, cfg.get("slowa_mix", []))
+        or looks_like_mix(title, cfg.get("slowa_figurki", []))
+    )
+
+
 def dedupe(matches: list) -> list:
     best = {}
     for m in matches:
@@ -116,7 +128,6 @@ def run(cfg: dict) -> int:
         "gemini": int(vcfg.get("gemini_na_przebieg", 15)),
     }
     deadline = time.time() + float(cfg.get("max_czas_przebiegu_min", 8)) * 60
-    mix_words = cfg.get("slowa_mix", [])
     exclude_words = cfg.get("slowa_wykluczajace", [])
     sent = 0
     collector = _Collector()
@@ -154,7 +165,7 @@ def run(cfg: dict) -> int:
                 continue
             matches = text_matches(full_text, elements)
             n_imgs = 0
-            if not bootstrap and not matches and listing.images and looks_like_mix(listing.title, mix_words):
+            if not bootstrap and not matches and listing.images and should_analyze(listing.title, full_text, cfg):
                 img_matches, n_imgs = analyze_images(s, listing, cfg, elements, lookup, db, budget)
                 stats[name]["analiza_zdjec"] += 1
                 matches += img_matches

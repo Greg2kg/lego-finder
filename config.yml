@@ -13,9 +13,40 @@ max_czas_przebiegu_min: 8
 # Po ilu dniach zapominać stare ogłoszenia.
 trzymaj_historie_dni: 120
 
-# Zdjęcia analizujemy TYLKO w ogłoszeniach, których TYTUŁ zawiera któreś z tych słów
-# (czyli wygląda na mix/hurt klocków – nie na pojedynczy zestaw czy figurkę na sztuki).
+# KIEDY ANALIZOWAĆ ZDJĘCIA (oszczędza darmowe limity i ogranicza fałszywe alarmy):
+#  1. ogłoszenie z inną serią (lista `inne_serie`) i BEZ Star Wars  -> pomijane,
+#  2. w przeciwnym razie analizowane, gdy w TYTULE jest słowo ze `slowa_star_wars`,
+#     `slowa_mix` albo `slowa_figurki`.
 # Wielkość liter i polskie znaki nie mają znaczenia.
+slowa_star_wars:
+  - star wars
+  - starwars
+  - sw
+  - gwiezdne wojny
+  - rebel
+  - rebelia
+  - rebelianci
+  - rebelianccy
+  - rebelianckich
+  - resistance
+  - ruch oporu
+  - imperium
+  - imperial
+  - klon
+  - klony
+  - clone
+  - clones
+  - jedi
+  - sith
+  - mandalorian
+  - stormtrooper
+  - szturmowcy
+  - x wing
+  - y wing
+  - b wing
+  - a wing
+  - tie
+
 slowa_mix:
   - mix
   - miks
@@ -36,6 +67,52 @@ slowa_mix:
   - job lot
   - konvolut
   - kiloware
+
+slowa_figurki:
+  - figurki
+  - figurek
+  - minifigurki
+  - minifigurek
+  - minifigures
+  - minifiguren
+  - ludziki
+  - ludzikow
+  - glowy
+  - glowki
+  - kaski
+  - helmy
+
+inne_serie:
+  - city
+  - friends
+  - ninjago
+  - harry potter
+  - technic
+  - duplo
+  - creator
+  - minecraft
+  - marvel
+  - super heroes
+  - dc
+  - batman
+  - disney
+  - elves
+  - chima
+  - nexo
+  - jurassic
+  - hidden side
+  - dreamzzz
+  - speed champions
+  - architecture
+  - avatar
+  - monkie kid
+  - lord of the rings
+  - wladca pierscieni
+  - hobbit
+  - indiana jones
+  - spongebob
+  - minions
+  - overwatch
 
 # Ogłoszenia z tymi słowami w tytule lub opisie są całkowicie pomijane (podróbki, zamienniki).
 slowa_wykluczajace:
@@ -79,6 +156,8 @@ zrodla:
       - lego luzem
       - lego minifigurki
       - lego figurki zestaw
+      - lego star wars figurki
+      - lego star wars mix
 
   allegro_lokalnie:
     wlaczone: true
@@ -86,6 +165,7 @@ zrodla:
       - lego mix
       - klocki lego kg
       - lego minifigurki
+      - lego star wars figurki
 
   vinted:
     wlaczone: true
@@ -96,6 +176,7 @@ zrodla:
       - lego minifigurki
       - lego figurki
       - lego kg
+      - lego star wars figurki
 
   ebay:
     wlaczone: true                # działa tylko, gdy dodasz sekrety EBAY_CLIENT_ID i EBAY_CLIENT_SECRET
