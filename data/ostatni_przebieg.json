@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-11 07:03:59",
+  "czas_utc": "2026-12-11 09:06:50",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,12 +10,12 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 215,
-      "ze_zdjeciami": 213,
-      "nowe": 38,
-      "analiza_zdjec": 28,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/4e5tpy5qsy4t3-PL/image;s=1000x1000"
+      "pobrane": 206,
+      "ze_zdjeciami": 204,
+      "nowe": 91,
+      "analiza_zdjec": 14,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/7kgjzcokegmz1-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 162,
@@ -24,26 +24,39 @@
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
+    },
+    "vinted": {
+      "pobrane": 0,
+      "ze_zdjeciami": 0,
+      "nowe": 0,
+      "analiza_zdjec": 0,
+      "trafienia": 0,
+      "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 60,
-  "gemini_wywolan": 15,
-  "gemini_dzis": 58,
-  "powiadomien": 1,
+  "brickognize_wywolan": 37,
+  "gemini_wywolan": 14,
+  "gemini_dzis": 72,
+  "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
-    "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)"
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
+    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego mix': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+mix&order=newest_first&per_page=48&page=1",
+    "finder.sources.vinted: Vinted: błąd dla zapytania 'klocki lego': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=klocki+lego&order=newest_first&per_page=48&page=1",
+    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego minifigurki': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+minifigurki&order=newest_first&per_page=48&page=1",
+    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego figurki': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+figurki&order=newest_first&per_page=48&page=1",
+    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego kg': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+kg&order=newest_first&per_page=48&page=1"
   ]
 }
