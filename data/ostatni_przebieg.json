@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-11 03:20:41",
+  "czas_utc": "2026-12-11 05:16:33",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,12 +10,12 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 211,
-      "ze_zdjeciami": 209,
-      "nowe": 62,
-      "analiza_zdjec": 52,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/95kufd1i20wc3-PL/image;s=1000x1000"
+      "pobrane": 214,
+      "ze_zdjeciami": 212,
+      "nowe": 29,
+      "analiza_zdjec": 26,
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/hkd19in7epzy2-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 162,
@@ -28,8 +28,8 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 28,
-  "powiadomien": 1,
+  "gemini_dzis": 43,
+  "powiadomien": 2,
   "ostrzezenia": [
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
     "finder.vision: Gemini gemini-flash-latest: wyczerpany darmowy limit (429)",
