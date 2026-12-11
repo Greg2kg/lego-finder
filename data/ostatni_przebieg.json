@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-11 10:50:59",
+  "czas_utc": "2026-12-11 12:16:52",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,66 +10,37 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 276,
-      "ze_zdjeciami": 272,
-      "nowe": 162,
-      "analiza_zdjec": 81,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/hkd19in7epzy2-PL/image;s=1000x1000",
-      "pominiete": 12
+      "pobrane": 287,
+      "ze_zdjeciami": 283,
+      "nowe": 104,
+      "analiza_zdjec": 38,
+      "trafienia": 3,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
+      "pominiete": 5
     },
     "allegro_lokalnie": {
-      "pobrane": 219,
-      "ze_zdjeciami": 219,
-      "nowe": 47,
-      "analiza_zdjec": 30,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12",
-      "pominiete": 17
-    },
-    "vinted": {
-      "pobrane": 0,
-      "ze_zdjeciami": 0,
-      "nowe": 0,
+      "pobrane": 218,
+      "ze_zdjeciami": 200,
+      "nowe": 1,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": ""
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
+    },
+    "vinted": {
+      "pobrane": 105,
+      "ze_zdjeciami": 105,
+      "nowe": 105,
+      "analiza_zdjec": 0,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_02211_f32URdTDjZyLcqDN1k6hTqH9/ef20c618.webp?s=b680d23fb979cb750e2bfcc27c0537e59c200fba",
+      "pominiete": 4
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 87,
-  "powiadomien": 1,
+  "gemini_dzis": 102,
+  "powiadomien": 3,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.vision: Gemini gemini-2.5-flash: błąd 404",
-    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/qk7wkw831nv63-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/qk7wkw831nv63-PL/image;s=1000x1000",
-    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/0zt07gntgjb92-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/0zt07gntgjb92-PL/image;s=1000x1000",
-    "finder.http: Nie pobrano zdjęcia https://allegro.pl/oferta/lego-star-wars-9-2025-figurka-mandalorian-din-djarin-19192060358: 403 Client Error: Forbidden for url: https://allegro.pl/oferta/lego-star-wars-9-2025-figurka-mandalorian-din-djarin-19192060358",
-    "finder.http: Nie pobrano zdjęcia https://allegro.pl/oferta/lego-star-wars-8-2025-figurka-luke-skywalker-19192133967: 403 Client Error: Forbidden for url: https://allegro.pl/oferta/lego-star-wars-8-2025-figurka-luke-skywalker-19192133967",
-    "finder.http: Nie pobrano zdjęcia https://allegro.pl/oferta/lego-star-wars-11-2025-figurka-clone-shock-trooper-19193332026: 403 Client Error: Forbidden for url: https://allegro.pl/oferta/lego-star-wars-11-2025-figurka-clone-shock-trooper-19193332026",
-    "finder.http: Nie pobrano zdjęcia https://allegro.pl/oferta/lego-star-wars-9-2025-figurka-mandalorian-din-djarin-19199577126: HTTPSConnectionPool(host='allegro.pl', port=443): Read timed out. (read timeout=20)",
-    "finder.http: Nie pobrano zdjęcia https://allegro.pl/oferta/lego-star-wars-komiks-z-figurka-maula-i-karta-nowy-zafoliowany-gratisy-19207741153: 403 Client Error: Forbidden for url: https://allegro.pl/oferta/lego-star-wars-komiks-z-figurka-maula-i-karta-nowy-zafoliowany-gratisy-19207741153",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego mix': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+mix&order=newest_first&per_page=48&page=1",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'klocki lego': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=klocki+lego&order=newest_first&per_page=48&page=1",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego minifigurki': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+minifigurki&order=newest_first&per_page=48&page=1",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego figurki': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+figurki&order=newest_first&per_page=48&page=1",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego kg': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+kg&order=newest_first&per_page=48&page=1",
-    "finder.sources.vinted: Vinted: błąd dla zapytania 'lego star wars figurki': 404 Client Error: Not Found for url: https://www.vinted.pl/api/v2/catalog/items?search_text=lego+star+wars+figurki&order=newest_first&per_page=48&page=1"
+    "finder.vision: Gemini gemini-flash-latest: błąd 503"
   ]
 }
