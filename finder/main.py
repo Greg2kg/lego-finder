@@ -117,6 +117,7 @@ def run(cfg: dict) -> int:
     }
     deadline = time.time() + float(cfg.get("max_czas_przebiegu_min", 8)) * 60
     mix_words = cfg.get("slowa_mix", [])
+    exclude_words = cfg.get("slowa_wykluczajace", [])
     sent = 0
     collector = _Collector()
     logging.getLogger().addHandler(collector)
@@ -146,9 +147,14 @@ def run(cfg: dict) -> int:
                 log.info("Koniec czasu przebiegu – reszta w następnym")
                 break
             full_text = f"{listing.title}\n{listing.description}"
+            if looks_like_mix(full_text, exclude_words):
+                stats[name]["pominiete"] = stats[name].get("pominiete", 0) + 1
+                db.mark_seen(listing, False, 0, "pominiete: wykluczenie")
+                db.commit()
+                continue
             matches = text_matches(full_text, elements)
             n_imgs = 0
-            if not bootstrap and not matches and listing.images and looks_like_mix(full_text, mix_words):
+            if not bootstrap and not matches and listing.images and looks_like_mix(listing.title, mix_words):
                 img_matches, n_imgs = analyze_images(s, listing, cfg, elements, lookup, db, budget)
                 stats[name]["analiza_zdjec"] += 1
                 matches += img_matches

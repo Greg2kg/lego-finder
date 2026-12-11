@@ -13,27 +13,44 @@ max_czas_przebiegu_min: 8
 # Po ilu dniach zapominać stare ogłoszenia.
 trzymaj_historie_dni: 120
 
-# Zdjęcia analizujemy TYLKO w ogłoszeniach, których tytuł/opis zawiera któreś z tych słów
-# (oszczędza darmowe limity). Wielkość liter i polskie znaki nie mają znaczenia.
+# Zdjęcia analizujemy TYLKO w ogłoszeniach, których TYTUŁ zawiera któreś z tych słów
+# (czyli wygląda na mix/hurt klocków – nie na pojedynczy zestaw czy figurkę na sztuki).
+# Wielkość liter i polskie znaki nie mają znaczenia.
 slowa_mix:
   - mix
   - miks
+  - mixy
   - kg
   - kilo
+  - kilogram
+  - na wage
   - luzem
-  - zestaw klockow
-  - klocki
-  - minifigurki
-  - figurki
-  - ludziki
+  - hurt
+  - hurtem
   - paka
   - worek
-  - kolekcja
-  - lot
+  - karton klockow
+  - pudlo klockow
+  - wiadro
   - bulk
+  - job lot
   - konvolut
   - kiloware
-  - minifiguren
+
+# Ogłoszenia z tymi słowami w tytule lub opisie są całkowicie pomijane (podróbki, zamienniki).
+slowa_wykluczajace:
+  - kompatybilne
+  - kompatybilny
+  - kompatybilnych
+  - zamiennik
+  - zamienniki
+  - nie lego
+  - typu lego
+  - jak lego
+  - podobne do lego
+  - lepin
+  - cobi
+  - sluban
 
 rozpoznawanie:
   zdjec_na_ogloszenie: 4          # ile pierwszych zdjęć z ogłoszenia sprawdzać
