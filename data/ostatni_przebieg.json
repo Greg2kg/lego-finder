@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-11 12:16:52",
+  "czas_utc": "2026-12-11 14:07:50",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,37 +10,37 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 287,
-      "ze_zdjeciami": 283,
-      "nowe": 104,
-      "analiza_zdjec": 38,
-      "trafienia": 3,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
-      "pominiete": 5
+      "pobrane": 286,
+      "ze_zdjeciami": 284,
+      "nowe": 103,
+      "analiza_zdjec": 17,
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/ceqbseaavrc83-PL/image;s=1000x1000",
+      "pominiete": 7
     },
     "allegro_lokalnie": {
       "pobrane": 218,
-      "ze_zdjeciami": 200,
-      "nowe": 1,
+      "ze_zdjeciami": 201,
+      "nowe": 3,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 105,
       "ze_zdjeciami": 105,
-      "nowe": 105,
+      "nowe": 2,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_02211_f32URdTDjZyLcqDN1k6hTqH9/ef20c618.webp?s=b680d23fb979cb750e2bfcc27c0537e59c200fba",
-      "pominiete": 4
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_00300_yZQTjQWqGhRfyEhYypAEwA8q/59d3354d.webp?s=921378110c9d9428f3585ee0ebefdcc11f88fba2"
     }
   },
-  "brickognize_wywolan": 60,
+  "brickognize_wywolan": 41,
   "gemini_wywolan": 15,
-  "gemini_dzis": 102,
-  "powiadomien": 3,
+  "gemini_dzis": 117,
+  "powiadomien": 2,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd 503"
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
   ]
 }
