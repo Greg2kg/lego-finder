@@ -34,7 +34,7 @@ def _from_jsonld(soup) -> list:
                     for i in raw:  # obraz bywa tekstem albo obiektem ImageObject
                         if isinstance(i, dict):
                             i = i.get("contentUrl") or i.get("url") or ""
-                        if isinstance(i, str) and i:
+                        if isinstance(i, str) and i and "allegroimg" in i:
                             imgs.append(re.sub(r"^https:/(?!/)", "https://", i))
                     offers = node.get("offers") or {}
                     price = offers.get("price", "") if isinstance(offers, dict) else ""

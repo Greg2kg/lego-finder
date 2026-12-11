@@ -102,11 +102,17 @@ def test_vinted_parse():
     from finder.sources import vinted
 
     class R:
+        status_code = 200
+        headers = {"X-Anon-Id": "anon1"}
+        text = '{"CSRF_TOKEN":"tok"}'
+
         def __init__(self, data=None): self.data = data
         def raise_for_status(self): pass
         def json(self): return self.data
 
     class S:
+        cookies = {}
+
         def get(self, url, **kw):
             if "api" not in url:
                 return R()
@@ -115,4 +121,5 @@ def test_vinted_parse():
                                  "photo": {"url": "a.jpg", "full_size_url": "b.jpg"}}]})
 
     out = vinted.fetch(S(), {"queries": ["lego mix", "lego"]})
+    assert vinted._bootstrap(S())["X-Anon-Id"] == "anon1"
     assert len(out) == 1 and out[0].price == "20.0 PLN" and out[0].images == ["b.jpg"]

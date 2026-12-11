@@ -23,6 +23,8 @@ def download_image(s: requests.Session, url: str, max_bytes: int = 6_000_000):
     """Zwraca (bajty, mime) albo (None, None)."""
     try:
         r = s.get(url, timeout=20)
+        if r.status_code == 404 and ";s=" in url:  # OLX: brak wersji w danym rozmiarze -> oryginał
+            r = s.get(url.split(";s=")[0], timeout=20)
         r.raise_for_status()
         if len(r.content) > max_bytes or len(r.content) < 500:
             log.warning("Zdjęcie pominięte (rozmiar %d B): %s", len(r.content), url[:200])
