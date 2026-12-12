@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-12 22:40:08",
+  "czas_utc": "2026-12-12 23:45:43",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,30 +10,29 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 286,
-      "ze_zdjeciami": 284,
-      "nowe": 82,
-      "analiza_zdjec": 34,
+      "pobrane": 285,
+      "ze_zdjeciami": 283,
+      "nowe": 46,
+      "analiza_zdjec": 19,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/w3cjrlv5gn3x2-PL/image;s=1000x1000",
-      "pominiete": 5
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/uno15dif01u21-PL/image;s=1000x1000",
+      "pominiete": 3
     },
     "allegro_lokalnie": {
       "pobrane": 219,
       "ze_zdjeciami": 202,
-      "nowe": 2,
+      "nowe": 3,
       "analiza_zdjec": 1,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12",
-      "pominiete": 1
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
     },
     "vinted": {
-      "pobrane": 100,
-      "ze_zdjeciami": 100,
-      "nowe": 6,
-      "analiza_zdjec": 3,
+      "pobrane": 99,
+      "ze_zdjeciami": 99,
+      "nowe": 8,
+      "analiza_zdjec": 4,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_0257e_kRqL6MJ7yn2X8Mz5VYyUPZcC/7ac6794a.webp?s=bdf00974aab53e6577ac2df3021bd8fc4d97cec3"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_02056_NxzthJq4JnZ9ejNu9zLb1RZv/32e6faee.webp?s=7b553fc3d667657f18ce8adbaf340962befd09ed"
     }
   },
   "brickognize_wywolan": 60,
