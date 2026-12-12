@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-12 03:10:20",
+  "czas_utc": "2026-12-12 04:49:26",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -12,10 +12,11 @@
     "olx": {
       "pobrane": 287,
       "ze_zdjeciami": 282,
-      "nowe": 22,
-      "analiza_zdjec": 13,
+      "nowe": 8,
+      "analiza_zdjec": 4,
       "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/65uowicz0nix2-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/uno15dif01u21-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 213,
@@ -29,14 +30,14 @@
       "pobrane": 105,
       "ze_zdjeciami": 105,
       "nowe": 2,
-      "analiza_zdjec": 0,
+      "analiza_zdjec": 2,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/06_00094_hWqhd5VNFYuTRLdAKG2cHVvR/89dd4f16.webp?s=2e195082890b306af2e17736508e55e89669c297"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_01217_4dGk7k6zacwSExCKiGS6cfrs/979a3398.webp?s=daaed7fe463863c1963ac372332a303a1bb2f642"
     }
   },
-  "brickognize_wywolan": 30,
-  "gemini_wywolan": 13,
-  "gemini_dzis": 28,
+  "brickognize_wywolan": 12,
+  "gemini_wywolan": 6,
+  "gemini_dzis": 34,
   "powiadomien": 1,
   "ostrzezenia": []
 }
