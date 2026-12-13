@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-13 11:04:18",
+  "czas_utc": "2026-12-13 12:09:35",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,36 +10,34 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 262,
-      "ze_zdjeciami": 262,
-      "nowe": 115,
-      "analiza_zdjec": 13,
+      "pobrane": 299,
+      "ze_zdjeciami": 297,
+      "nowe": 133,
+      "analiza_zdjec": 46,
       "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/85uf2o9ixrth2-PL/image;s=1000x1000",
-      "pominiete": 3
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/06nli2pvtw0p3-PL/image;s=1000x1000",
+      "pominiete": 8
     },
     "allegro_lokalnie": {
       "pobrane": 219,
       "ze_zdjeciami": 202,
-      "nowe": 2,
-      "analiza_zdjec": 0,
+      "nowe": 3,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e8954/bb1ef4d84cd1b09a8dced75afd12"
     },
     "vinted": {
-      "pobrane": 100,
-      "ze_zdjeciami": 100,
+      "pobrane": 98,
+      "ze_zdjeciami": 98,
       "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/06_01fd7_XYeq3FKacjGu5X3cMdy9imYF/dbe4664a.webp?s=9735b5fac3b07300061aad66f1611b13a55ac51c"
     }
   },
-  "brickognize_wywolan": 27,
-  "gemini_wywolan": 13,
-  "gemini_dzis": 70,
+  "brickognize_wywolan": 60,
+  "gemini_wywolan": 15,
+  "gemini_dzis": 85,
   "powiadomien": 1,
-  "ostrzezenia": [
-    "finder.sources.olx: OLX: błąd dla zapytania 'lego star wars mix' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+star+wars+mix&sort_by=created_at%3Adesc; strona: 504 Server Error: Gateway Time-out for url: https://www.olx.pl/oferty/q-lego-star-wars-mix/?search%5Border%5D=created_at%3Adesc)"
-  ]
+  "ostrzezenia": []
 }
