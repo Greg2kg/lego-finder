@@ -14,7 +14,7 @@ SEARCH_URL = "https://api.ebay.com/buy/browse/v1/item_summary/search"
 def _token(s) -> str | None:
     cid, csec = secret("EBAY_CLIENT_ID"), secret("EBAY_CLIENT_SECRET")
     if not cid or not csec:
-        log.info("eBay: brak EBAY_CLIENT_ID / EBAY_CLIENT_SECRET – pomijam")
+        log.warning("eBay: brak EBAY_CLIENT_ID / EBAY_CLIENT_SECRET – pomijam")
         return None
     auth = base64.b64encode(f"{cid}:{csec}".encode()).decode()
     r = s.post(
