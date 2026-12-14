@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-14 06:37:57",
+  "czas_utc": "2026-12-14 07:38:46",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,12 +10,12 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 310,
-      "ze_zdjeciami": 309,
-      "nowe": 42,
-      "analiza_zdjec": 13,
-      "trafienia": 5,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
+      "pobrane": 298,
+      "ze_zdjeciami": 295,
+      "nowe": 51,
+      "analiza_zdjec": 23,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/7b2zler8nb9h3-PL/image;s=1000x1000",
       "pominiete": 2
     },
     "allegro_lokalnie": {
@@ -29,15 +29,17 @@
     "vinted": {
       "pobrane": 92,
       "ze_zdjeciami": 92,
-      "nowe": 3,
-      "analiza_zdjec": 2,
-      "trafienia": 1,
+      "nowe": 0,
+      "analiza_zdjec": 0,
+      "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/03_018c8_BJ2FzxyDytRLnp8mD87Jt9pi/757b9727.webp?s=ee30f0dea964acc96a703a0903c249e001d5a405"
     }
   },
-  "brickognize_wywolan": 38,
+  "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 36,
-  "powiadomien": 6,
-  "ostrzezenia": []
+  "gemini_dzis": 51,
+  "powiadomien": 1,
+  "ostrzezenia": [
+    "finder.sources.ebay: eBay: nie udało się pobrać tokenu: 401 Client Error: Unauthorized for url: https://api.ebay.com/identity/v1/oauth2/token"
+  ]
 }
