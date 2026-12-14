@@ -1,45 +1,43 @@
 {
-  "czas_utc": "2026-12-14 20:30:03",
+  "czas_utc": "2026-12-14 21:43:01",
   "zrodla": {
     "ebay": {
-      "pobrane": 381,
-      "ze_zdjeciami": 381,
+      "pobrane": 390,
+      "ze_zdjeciami": 390,
       "nowe": 41,
-      "analiza_zdjec": 10,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/JnAAAeSwcTxrIEsK/s-l1600.jpg"
+      "analiza_zdjec": 13,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/1S4AAeSwae5pMwaB/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 290,
-      "ze_zdjeciami": 284,
-      "nowe": 106,
-      "analiza_zdjec": 0,
+      "pobrane": 284,
+      "ze_zdjeciami": 279,
+      "nowe": 131,
+      "analiza_zdjec": 58,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/6nk735on4f971-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/4nydq25nrvca3-PL/image;s=1000x1000;r=90",
+      "pominiete": 13
     },
     "allegro_lokalnie": {
       "pobrane": 223,
       "ze_zdjeciami": 206,
-      "nowe": 12,
-      "analiza_zdjec": 0,
+      "nowe": 13,
+      "analiza_zdjec": 3,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 92,
       "ze_zdjeciami": 92,
-      "nowe": 1,
+      "nowe": 3,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_0036f_L2tWeyGLoAecj7oqTTVW2Ga8/5f1e0604.webp?s=ff9d6637055a9346600833f35fd3929629292cc3"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_012a4_5FaJSAiCjjsDj4kfyDS9n8aC/73100e52.webp?s=881e396bba106752eb87726a744ebf7f2076da46"
     }
   },
-  "brickognize_wywolan": 39,
-  "gemini_wywolan": 10,
-  "gemini_dzis": 147,
-  "powiadomien": 1,
-  "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
-  ]
+  "brickognize_wywolan": 60,
+  "gemini_wywolan": 15,
+  "gemini_dzis": 162,
+  "powiadomien": 0,
+  "ostrzezenia": []
 }
