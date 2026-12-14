@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-13 23:10:19",
+  "czas_utc": "2026-12-14 00:17:21",
   "zrodla": {
     "ebay": {
       "pobrane": 0,
@@ -10,17 +10,18 @@
       "przyklad_zdjecia": ""
     },
     "olx": {
-      "pobrane": 302,
-      "ze_zdjeciami": 300,
-      "nowe": 85,
-      "analiza_zdjec": 38,
+      "pobrane": 290,
+      "ze_zdjeciami": 289,
+      "nowe": 81,
+      "analiza_zdjec": 4,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/w3cjrlv5gn3x2-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
+      "pominiete": 57
     },
     "allegro_lokalnie": {
       "pobrane": 219,
-      "ze_zdjeciami": 205,
-      "nowe": 1,
+      "ze_zdjeciami": 204,
+      "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
@@ -28,15 +29,15 @@
     "vinted": {
       "pobrane": 93,
       "ze_zdjeciami": 93,
-      "nowe": 0,
+      "nowe": 3,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/03_023e9_7iPoNFmv3wnatDmWwR4pTEjJ/7ee6dc89.webp?s=32b0cb6237142b282a56c60155ac6596cca7e48a"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_01674_sq5Nzvj2vxzcQ2meUhLPiSng/4ef03186.webp?s=896023f82539b81866be9dc404fccb3d6cd8b2a2"
     }
   },
-  "brickognize_wywolan": 60,
-  "gemini_wywolan": 0,
-  "gemini_dzis": 200,
+  "brickognize_wywolan": 8,
+  "gemini_wywolan": 4,
+  "gemini_dzis": 4,
   "powiadomien": 0,
   "ostrzezenia": []
 }
