@@ -1,46 +1,45 @@
 {
-  "czas_utc": "2026-12-14 13:32:36",
+  "czas_utc": "2026-12-14 15:38:10",
   "zrodla": {
     "ebay": {
-      "pobrane": 392,
-      "ze_zdjeciami": 392,
-      "nowe": 57,
+      "pobrane": 389,
+      "ze_zdjeciami": 389,
+      "nowe": 50,
       "analiza_zdjec": 19,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/jpUAAeSw0I1rH-Tm/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/P3gAAeSwKl9rH~yt/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 286,
-      "ze_zdjeciami": 283,
-      "nowe": 115,
-      "analiza_zdjec": 58,
+      "pobrane": 293,
+      "ze_zdjeciami": 292,
+      "nowe": 127,
+      "analiza_zdjec": 63,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/r2it0nuhypxp3-PL/image;s=1000x1000",
-      "pominiete": 6
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/aic3rz0me3m11-PL/image;s=1000x1000",
+      "pominiete": 5
     },
     "allegro_lokalnie": {
       "pobrane": 221,
-      "ze_zdjeciami": 206,
-      "nowe": 2,
-      "analiza_zdjec": 1,
+      "ze_zdjeciami": 205,
+      "nowe": 6,
+      "analiza_zdjec": 6,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 92,
       "ze_zdjeciami": 92,
-      "nowe": 1,
-      "analiza_zdjec": 1,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/04_02432_3v24QcgD4iD2NPQmrGt6wa2H/b6f02c61.webp?s=f2e6948b0bf0c89c8649ac7888b3c6cdb49b42ff"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 92,
+  "gemini_dzis": 107,
   "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/cy93du12vayy1-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/cy93du12vayy1-PL/image"
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
   ]
 }
