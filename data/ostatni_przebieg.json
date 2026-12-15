@@ -1,30 +1,31 @@
 {
-  "czas_utc": "2026-12-15 02:02:00",
+  "czas_utc": "2026-12-15 03:42:47",
   "zrodla": {
     "ebay": {
       "pobrane": 388,
       "ze_zdjeciami": 388,
-      "nowe": 9,
-      "analiza_zdjec": 4,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/AY0AAeSww59rIJPg/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 295,
-      "ze_zdjeciami": 292,
-      "nowe": 25,
-      "analiza_zdjec": 7,
-      "trafienia": 3,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/kqiyj9u5c9sa-PL/image;s=1000x1000",
-      "pominiete": 3
+      "pobrane": 296,
+      "ze_zdjeciami": 293,
+      "nowe": 4,
+      "analiza_zdjec": 1,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/dkffw1l6yfr11-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 223,
       "ze_zdjeciami": 206,
-      "nowe": 0,
+      "nowe": 1,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd",
+      "pominiete": 1
     },
     "vinted": {
       "pobrane": 95,
@@ -32,14 +33,12 @@
       "nowe": 4,
       "analiza_zdjec": 3,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/02_01f96_pacFjRsoxrtmCBMUKvaUxNsH/3ecd39b4.webp?s=b64d8abe401b8d707dd4777438cc7d0ffe01c81d"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/02_01408_U6XxGBPxjKfFxrpCbUAdLa8R/3e602a0c.webp?s=5f9dc172738b111695276b9e3fd59e35aee8e844"
     }
   },
-  "brickognize_wywolan": 32,
-  "gemini_wywolan": 14,
-  "gemini_dzis": 29,
-  "powiadomien": 3,
-  "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-lite-latest: błąd 503"
-  ]
+  "brickognize_wywolan": 8,
+  "gemini_wywolan": 5,
+  "gemini_dzis": 34,
+  "powiadomien": 0,
+  "ostrzezenia": []
 }
