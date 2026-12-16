@@ -1,27 +1,27 @@
 {
-  "czas_utc": "2026-12-16 10:55:43",
+  "czas_utc": "2026-12-16 11:51:22",
   "zrodla": {
     "ebay": {
-      "pobrane": 391,
-      "ze_zdjeciami": 391,
-      "nowe": 21,
-      "analiza_zdjec": 11,
+      "pobrane": 397,
+      "ze_zdjeciami": 397,
+      "nowe": 18,
+      "analiza_zdjec": 3,
       "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/0LUAAeSwFnlrImaW/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/H4cAAeSwRHxrImza/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 300,
-      "ze_zdjeciami": 299,
-      "nowe": 108,
-      "analiza_zdjec": 10,
+      "pobrane": 297,
+      "ze_zdjeciami": 297,
+      "nowe": 113,
+      "analiza_zdjec": 8,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/97d5sk3o6y2z2-PL/image;s=1000x1000",
-      "pominiete": 2
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/dkffw1l6yfr11-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 224,
       "ze_zdjeciami": 205,
-      "nowe": 1,
+      "nowe": 4,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e9f11/45b448044aa6a41095cfabf5af3d"
@@ -29,20 +29,20 @@
     "vinted": {
       "pobrane": 94,
       "ze_zdjeciami": 94,
-      "nowe": 1,
+      "nowe": 2,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/03_00de4_niavPLeWesySYrWMEh68L77X/2bfcf4a6.webp?s=ea77b74d8faf722834a3e7db63b213a660b9cea4"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_0033a_qWDMuQum59kv1QDWd2C5hach/f32c2ba5.webp?s=093bed985ee88541e46660d6129e707b000f4b2d"
     }
   },
-  "brickognize_wywolan": 60,
-  "gemini_wywolan": 15,
-  "gemini_dzis": 77,
+  "brickognize_wywolan": 27,
+  "gemini_wywolan": 11,
+  "gemini_dzis": 88,
   "powiadomien": 1,
   "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
   ]
 }
