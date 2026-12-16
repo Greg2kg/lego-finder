@@ -1,35 +1,35 @@
 {
-  "czas_utc": "2026-12-16 15:31:53",
+  "czas_utc": "2026-12-16 16:15:47",
   "zrodla": {
     "ebay": {
-      "pobrane": 398,
-      "ze_zdjeciami": 398,
-      "nowe": 30,
-      "analiza_zdjec": 13,
-      "trafienia": 2,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/MoMAAeSw0khrIqNv/s-l1600.jpg"
+      "pobrane": 401,
+      "ze_zdjeciami": 401,
+      "nowe": 21,
+      "analiza_zdjec": 8,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/bLAAAeSwONdrIrV9/s-l1600.jpg"
     },
     "olx": {
       "pobrane": 292,
-      "ze_zdjeciami": 290,
-      "nowe": 111,
-      "analiza_zdjec": 58,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vewg730ycep81-PL/image;s=1000x1000",
-      "pominiete": 7
+      "ze_zdjeciami": 289,
+      "nowe": 55,
+      "analiza_zdjec": 15,
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/hayrs04aspq8-PL/image;s=1000x1000",
+      "pominiete": 4
     },
     "allegro_lokalnie": {
-      "pobrane": 222,
-      "ze_zdjeciami": 204,
-      "nowe": 11,
-      "analiza_zdjec": 4,
+      "pobrane": 223,
+      "ze_zdjeciami": 205,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 93,
       "ze_zdjeciami": 93,
-      "nowe": 1,
+      "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/05_009ac_uewQogyFQizsRaPfG1kQChHG/560fb20d.webp?s=42deeae7974161aafdbd24ab204eaec5c95ee89f"
@@ -37,10 +37,7 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 144,
-  "powiadomien": 2,
-  "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-lite-latest: błąd 503",
-    "finder.vision: Gemini gemini-flash-lite-latest: błąd 503"
-  ]
+  "gemini_dzis": 159,
+  "powiadomien": 3,
+  "ostrzezenia": []
 }
