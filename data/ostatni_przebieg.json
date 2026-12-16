@@ -1,43 +1,46 @@
 {
-  "czas_utc": "2026-12-16 16:15:47",
+  "czas_utc": "2026-12-16 17:02:21",
   "zrodla": {
     "ebay": {
-      "pobrane": 401,
-      "ze_zdjeciami": 401,
-      "nowe": 21,
-      "analiza_zdjec": 8,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/bLAAAeSwONdrIrV9/s-l1600.jpg"
+      "pobrane": 399,
+      "ze_zdjeciami": 399,
+      "nowe": 18,
+      "analiza_zdjec": 7,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/q1wAAeSwbRdrIri-/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 292,
-      "ze_zdjeciami": 289,
-      "nowe": 55,
-      "analiza_zdjec": 15,
-      "trafienia": 2,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/hayrs04aspq8-PL/image;s=1000x1000",
-      "pominiete": 4
+      "pobrane": 223,
+      "ze_zdjeciami": 222,
+      "nowe": 58,
+      "analiza_zdjec": 16,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
+      "pominiete": 2
     },
     "allegro_lokalnie": {
       "pobrane": 223,
       "ze_zdjeciami": 205,
-      "nowe": 0,
-      "analiza_zdjec": 0,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 93,
       "ze_zdjeciami": 93,
-      "nowe": 0,
-      "analiza_zdjec": 0,
+      "nowe": 2,
+      "analiza_zdjec": 1,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/05_009ac_uewQogyFQizsRaPfG1kQChHG/560fb20d.webp?s=42deeae7974161aafdbd24ab204eaec5c95ee89f"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/04_011cf_ZqDuNvRpNKqtoRGLpksmaif6/6be59ea0.webp?s=eedd00640a7a4bf14f9edf0b3ea1e70537414bf5"
     }
   },
-  "brickognize_wywolan": 60,
+  "brickognize_wywolan": 52,
   "gemini_wywolan": 15,
-  "gemini_dzis": 159,
-  "powiadomien": 3,
-  "ostrzezenia": []
+  "gemini_dzis": 174,
+  "powiadomien": 0,
+  "ostrzezenia": [
+    "finder.sources.olx: OLX: błąd dla zapytania 'klocki lego kg' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=klocki+lego+kg&sort_by=created_at%3Adesc; strona: 502 Server Error: Bad Gateway for url: https://www.olx.pl/oferty/q-klocki-lego-kg/?search%5Border%5D=created_at%3Adesc)",
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego luzem' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+luzem&sort_by=created_at%3Adesc; strona: 502 Server Error: Bad Gateway for url: https://www.olx.pl/oferty/q-lego-luzem/?search%5Border%5D=created_at%3Adesc)"
+  ]
 }
