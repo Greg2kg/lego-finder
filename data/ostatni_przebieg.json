@@ -1,43 +1,45 @@
 {
-  "czas_utc": "2026-12-16 12:34:33",
+  "czas_utc": "2026-12-16 13:41:23",
   "zrodla": {
     "ebay": {
-      "pobrane": 405,
-      "ze_zdjeciami": 405,
-      "nowe": 20,
-      "analiza_zdjec": 9,
+      "pobrane": 403,
+      "ze_zdjeciami": 403,
+      "nowe": 22,
+      "analiza_zdjec": 11,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/Ji8AAeSwfTtrIoKW/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/ffcAAeSw63trIo~f/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 294,
-      "ze_zdjeciami": 294,
-      "nowe": 108,
-      "analiza_zdjec": 52,
+      "pobrane": 288,
+      "ze_zdjeciami": 287,
+      "nowe": 77,
+      "analiza_zdjec": 26,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
-      "pominiete": 7
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5xufl931dn0h3-PL/image;s=1000x1000",
+      "pominiete": 2
     },
     "allegro_lokalnie": {
-      "pobrane": 225,
-      "ze_zdjeciami": 206,
-      "nowe": 7,
-      "analiza_zdjec": 1,
+      "pobrane": 223,
+      "ze_zdjeciami": 204,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
-      "pobrane": 94,
-      "ze_zdjeciami": 94,
-      "nowe": 2,
-      "analiza_zdjec": 1,
+      "pobrane": 93,
+      "ze_zdjeciami": 93,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/01_0033a_qWDMuQum59kv1QDWd2C5hach/f32c2ba5.webp?s=093bed985ee88541e46660d6129e707b000f4b2d"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 103,
+  "gemini_dzis": 118,
   "powiadomien": 0,
-  "ostrzezenia": []
+  "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-lite-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  ]
 }
