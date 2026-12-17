@@ -1,27 +1,27 @@
 {
-  "czas_utc": "2026-12-17 19:29:49",
+  "czas_utc": "2026-12-17 20:07:15",
   "zrodla": {
     "ebay": {
-      "pobrane": 400,
-      "ze_zdjeciami": 400,
-      "nowe": 31,
-      "analiza_zdjec": 16,
+      "pobrane": 403,
+      "ze_zdjeciami": 403,
+      "nowe": 10,
+      "analiza_zdjec": 5,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/MGUAAeSwM8RrJDRG/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/jrIAAeSwRVlrJDzR/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 292,
-      "ze_zdjeciami": 292,
-      "nowe": 78,
-      "analiza_zdjec": 40,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5xufl931dn0h3-PL/image;s=1000x1000",
-      "pominiete": 3
+      "pobrane": 259,
+      "ze_zdjeciami": 253,
+      "nowe": 86,
+      "analiza_zdjec": 44,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
-      "pobrane": 213,
-      "ze_zdjeciami": 194,
-      "nowe": 0,
+      "pobrane": 212,
+      "ze_zdjeciami": 193,
+      "nowe": 1,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
@@ -38,6 +38,8 @@
   "brickognize_wywolan": 60,
   "gemini_wywolan": 0,
   "gemini_dzis": 200,
-  "powiadomien": 0,
-  "ostrzezenia": []
+  "powiadomien": 1,
+  "ostrzezenia": [
+    "finder.sources.olx: OLX: błąd dla zapytania 'klocki lego kg' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=klocki+lego+kg&sort_by=created_at%3Adesc; strona: 504 Server Error: Gateway Time-out for url: https://www.olx.pl/oferty/q-klocki-lego-kg/?search%5Border%5D=created_at%3Adesc)"
+  ]
 }
