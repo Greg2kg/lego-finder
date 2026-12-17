@@ -1,22 +1,22 @@
 {
-  "czas_utc": "2026-12-17 12:04:35",
+  "czas_utc": "2026-12-17 12:53:53",
   "zrodla": {
     "ebay": {
-      "pobrane": 399,
-      "ze_zdjeciami": 399,
-      "nowe": 20,
-      "analiza_zdjec": 7,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/Z~sAAeSwxjtrI8jb/s-l1600.jpg"
+      "pobrane": 389,
+      "ze_zdjeciami": 389,
+      "nowe": 23,
+      "analiza_zdjec": 13,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/asEAAeSwfm9rI9XU/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 288,
-      "ze_zdjeciami": 288,
-      "nowe": 66,
-      "analiza_zdjec": 24,
+      "pobrane": 302,
+      "ze_zdjeciami": 301,
+      "nowe": 83,
+      "analiza_zdjec": 32,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/n5k4gk8w25qo-PL/image;s=1000x1000",
-      "pominiete": 2
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/ggzk1drdowwc2-PL/image;s=1000x1000",
+      "pominiete": 6
     },
     "allegro_lokalnie": {
       "pobrane": 223,
@@ -24,12 +24,12 @@
       "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e9f11/45b448044aa6a41095cfabf5af3d"
     },
     "vinted": {
       "pobrane": 94,
       "ze_zdjeciami": 94,
-      "nowe": 1,
+      "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/03_01471_fvx8gBvSiPdsq6SUMFJ8GcCa/73abe98c.webp?s=b488fdb919d852505a48d2acc602569018703c1d"
@@ -37,7 +37,9 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 130,
-  "powiadomien": 0,
-  "ostrzezenia": []
+  "gemini_dzis": 145,
+  "powiadomien": 1,
+  "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  ]
 }
