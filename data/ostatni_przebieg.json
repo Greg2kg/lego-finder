@@ -1,45 +1,43 @@
 {
-  "czas_utc": "2026-12-17 20:07:15",
+  "czas_utc": "2026-12-17 20:55:28",
   "zrodla": {
     "ebay": {
-      "pobrane": 403,
-      "ze_zdjeciami": 403,
-      "nowe": 10,
-      "analiza_zdjec": 5,
+      "pobrane": 409,
+      "ze_zdjeciami": 409,
+      "nowe": 14,
+      "analiza_zdjec": 6,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/jrIAAeSwRVlrJDzR/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/4XQAAeSwCNhrJEES/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 259,
-      "ze_zdjeciami": 253,
-      "nowe": 86,
-      "analiza_zdjec": 44,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
-      "pominiete": 1
+      "pobrane": 286,
+      "ze_zdjeciami": 266,
+      "nowe": 68,
+      "analiza_zdjec": 23,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0y0t31yinetl2-PL/image;s=1000x1000",
+      "pominiete": 3
     },
     "allegro_lokalnie": {
-      "pobrane": 212,
-      "ze_zdjeciami": 193,
-      "nowe": 1,
-      "analiza_zdjec": 0,
+      "pobrane": 223,
+      "ze_zdjeciami": 204,
+      "nowe": 7,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
     },
     "vinted": {
       "pobrane": 94,
       "ze_zdjeciami": 94,
-      "nowe": 0,
+      "nowe": 2,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/06_0218a_UVaXmqxFp7RxbVnEQAVUF7DD/80ddb396.webp?s=ab09912e27d8daf3f029fbbd3f8afd52cd7715bb"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_01e1f_B2FggKzeixanuTdDizjGR87k/d604bed7.webp?s=9fcd04eabce6c62d94800d6820b7ba059e2b68c2"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 0,
   "gemini_dzis": 200,
-  "powiadomien": 1,
-  "ostrzezenia": [
-    "finder.sources.olx: OLX: błąd dla zapytania 'klocki lego kg' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=klocki+lego+kg&sort_by=created_at%3Adesc; strona: 504 Server Error: Gateway Time-out for url: https://www.olx.pl/oferty/q-klocki-lego-kg/?search%5Border%5D=created_at%3Adesc)"
-  ]
+  "powiadomien": 0,
+  "ostrzezenia": []
 }
