@@ -1,45 +1,43 @@
 {
-  "czas_utc": "2026-12-17 12:53:53",
+  "czas_utc": "2026-12-17 14:00:18",
   "zrodla": {
     "ebay": {
-      "pobrane": 389,
-      "ze_zdjeciami": 389,
-      "nowe": 23,
-      "analiza_zdjec": 13,
+      "pobrane": 380,
+      "ze_zdjeciami": 380,
+      "nowe": 24,
+      "analiza_zdjec": 12,
       "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/asEAAeSwfm9rI9XU/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/b00AAeSwfaprI9-k/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 302,
-      "ze_zdjeciami": 301,
+      "pobrane": 287,
+      "ze_zdjeciami": 287,
       "nowe": 83,
-      "analiza_zdjec": 32,
+      "analiza_zdjec": 42,
       "trafienia": 0,
       "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/ggzk1drdowwc2-PL/image;s=1000x1000",
-      "pominiete": 6
+      "pominiete": 3
     },
     "allegro_lokalnie": {
-      "pobrane": 223,
-      "ze_zdjeciami": 204,
-      "nowe": 0,
-      "analiza_zdjec": 0,
+      "pobrane": 222,
+      "ze_zdjeciami": 203,
+      "nowe": 8,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e9f11/45b448044aa6a41095cfabf5af3d"
     },
     "vinted": {
       "pobrane": 94,
       "ze_zdjeciami": 94,
-      "nowe": 0,
-      "analiza_zdjec": 0,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/03_01471_fvx8gBvSiPdsq6SUMFJ8GcCa/73abe98c.webp?s=b488fdb919d852505a48d2acc602569018703c1d"
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/04_002bd_hfdDbwRtAriQcMhPjjXXnV5W/559550c8.webp?s=aaa20a4f85d996666ea562342c45867d496b0b4a"
     }
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 145,
+  "gemini_dzis": 160,
   "powiadomien": 1,
-  "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
-  ]
+  "ostrzezenia": []
 }
