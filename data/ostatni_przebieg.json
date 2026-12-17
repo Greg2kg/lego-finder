@@ -1,21 +1,22 @@
 {
-  "czas_utc": "2026-12-17 09:39:42",
+  "czas_utc": "2026-12-17 10:28:24",
   "zrodla": {
     "ebay": {
-      "pobrane": 410,
-      "ze_zdjeciami": 410,
-      "nowe": 16,
-      "analiza_zdjec": 10,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/WDMAAeSwDDNrI6nb/s-l1600.jpg"
+      "pobrane": 409,
+      "ze_zdjeciami": 409,
+      "nowe": 31,
+      "analiza_zdjec": 20,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/YCoAAeSw32BrI7Er/s-l1600.jpg"
     },
     "olx": {
       "pobrane": 284,
-      "ze_zdjeciami": 281,
-      "nowe": 103,
-      "analiza_zdjec": 0,
+      "ze_zdjeciami": 283,
+      "nowe": 109,
+      "analiza_zdjec": 53,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/95kufd1i20wc3-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/219y179nkrmq1-PL/image;s=1000x1000",
+      "pominiete": 3
     },
     "allegro_lokalnie": {
       "pobrane": 224,
@@ -29,19 +30,17 @@
       "pobrane": 94,
       "ze_zdjeciami": 94,
       "nowe": 2,
-      "analiza_zdjec": 0,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://images1.vinted.net/tc/03_00e0f_zjUSkE7AF5ttcHVeSDq6N7rz/dfa699fa.webp?s=10cd8a492079f000c565d5618a6f6c325b112da6"
     }
   },
-  "brickognize_wywolan": 33,
-  "gemini_wywolan": 10,
-  "gemini_dzis": 85,
-  "powiadomien": 0,
+  "brickognize_wywolan": 60,
+  "gemini_wywolan": 15,
+  "gemini_dzis": 100,
+  "powiadomien": 1,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+    "finder.vision: Gemini gemini-flash-lite-latest: błąd 503"
   ]
 }
