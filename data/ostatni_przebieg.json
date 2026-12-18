@@ -1,42 +1,45 @@
 {
-  "czas_utc": "2026-12-18 00:13:43",
+  "czas_utc": "2026-12-18 01:26:32",
   "zrodla": {
     "ebay": {
-      "pobrane": 388,
-      "ze_zdjeciami": 388,
-      "nowe": 3,
-      "analiza_zdjec": 0,
+      "pobrane": 390,
+      "ze_zdjeciami": 390,
+      "nowe": 2,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/WeQAAeSwivRrJHZo/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 287,
-      "ze_zdjeciami": 287,
-      "nowe": 6,
-      "analiza_zdjec": 2,
+      "pobrane": 284,
+      "ze_zdjeciami": 284,
+      "nowe": 8,
+      "analiza_zdjec": 4,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vewg730ycep81-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/p5whi3qbpopr1-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 222,
       "ze_zdjeciami": 203,
-      "nowe": 0,
+      "nowe": 3,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec2ec/fae54fef47709d5351c1532b45dd"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e9f11/45b448044aa6a41095cfabf5af3d"
     },
     "vinted": {
-      "pobrane": 94,
-      "ze_zdjeciami": 94,
+      "pobrane": 0,
+      "ze_zdjeciami": 0,
       "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_01436_uq8CQ8nXTd26Mzqr5G15gc6t/8d2a5d41.webp?s=f51741468e3458646cb79f0ef626d0c5a5c68fb8"
+      "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 8,
-  "gemini_wywolan": 2,
-  "gemini_dzis": 2,
+  "brickognize_wywolan": 18,
+  "gemini_wywolan": 5,
+  "gemini_dzis": 7,
   "powiadomien": 0,
-  "ostrzezenia": []
+  "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-lite-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
+  ]
 }
