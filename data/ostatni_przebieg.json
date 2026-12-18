@@ -1,45 +1,42 @@
 {
-  "czas_utc": "2026-12-18 01:26:32",
+  "czas_utc": "2026-12-18 02:16:02",
   "zrodla": {
     "ebay": {
       "pobrane": 390,
       "ze_zdjeciami": 390,
-      "nowe": 2,
-      "analiza_zdjec": 1,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/WeQAAeSwivRrJHZo/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 284,
-      "ze_zdjeciami": 284,
-      "nowe": 8,
-      "analiza_zdjec": 4,
+      "pobrane": 282,
+      "ze_zdjeciami": 282,
+      "nowe": 1,
+      "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/p5whi3qbpopr1-PL/image;s=1000x1000",
-      "pominiete": 1
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 222,
       "ze_zdjeciami": 203,
-      "nowe": 3,
+      "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e9f11/45b448044aa6a41095cfabf5af3d"
     },
     "vinted": {
-      "pobrane": 0,
-      "ze_zdjeciami": 0,
-      "nowe": 0,
+      "pobrane": 94,
+      "ze_zdjeciami": 94,
+      "nowe": 1,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": ""
+      "przyklad_zdjecia": "https://images1.vinted.net/tc/01_01436_uq8CQ8nXTd26Mzqr5G15gc6t/8d2a5d41.webp?s=f51741468e3458646cb79f0ef626d0c5a5c68fb8"
     }
   },
-  "brickognize_wywolan": 18,
-  "gemini_wywolan": 5,
+  "brickognize_wywolan": 0,
+  "gemini_wywolan": 0,
   "gemini_dzis": 7,
   "powiadomien": 0,
-  "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-lite-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)"
-  ]
+  "ostrzezenia": []
 }
