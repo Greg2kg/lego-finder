@@ -1,21 +1,21 @@
 {
-  "czas_utc": "2026-12-19 01:53:07",
+  "czas_utc": "2026-12-19 02:41:21",
   "zrodla": {
     "ebay": {
-      "pobrane": 393,
-      "ze_zdjeciami": 393,
-      "nowe": 5,
-      "analiza_zdjec": 2,
+      "pobrane": 394,
+      "ze_zdjeciami": 394,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/FUgAAeSwn95rJcqX/s-l1600.jpg"
     },
     "olx": {
       "pobrane": 287,
       "ze_zdjeciami": 287,
-      "nowe": 3,
-      "analiza_zdjec": 1,
+      "nowe": 4,
+      "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/85uf2o9ixrth2-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 217,
@@ -34,9 +34,9 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 9,
-  "gemini_wywolan": 3,
-  "gemini_dzis": 12,
+  "brickognize_wywolan": 4,
+  "gemini_wywolan": 1,
+  "gemini_dzis": 13,
   "powiadomien": 0,
   "ostrzezenia": [
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
