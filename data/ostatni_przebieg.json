@@ -1,24 +1,24 @@
 {
-  "czas_utc": "2026-12-19 21:50:32",
+  "czas_utc": "2026-12-19 22:28:12",
   "zrodla": {
     "ebay": {
       "pobrane": 402,
       "ze_zdjeciami": 402,
-      "nowe": 7,
-      "analiza_zdjec": 2,
+      "nowe": 8,
+      "analiza_zdjec": 5,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/ibIAAeSw0TtrFKh-/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/TgcAAeSwl2NrJv2e/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 289,
-      "ze_zdjeciami": 289,
-      "nowe": 33,
-      "analiza_zdjec": 9,
+      "pobrane": 286,
+      "ze_zdjeciami": 285,
+      "nowe": 22,
+      "analiza_zdjec": 5,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/w0pfz5p7boce2-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/kry83inq0poi3-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 216,
+      "pobrane": 217,
       "ze_zdjeciami": 205,
       "nowe": 0,
       "analiza_zdjec": 0,
@@ -34,7 +34,7 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 41,
+  "brickognize_wywolan": 28,
   "gemini_wywolan": 0,
   "gemini_dzis": 200,
   "powiadomien": 0,
