@@ -1,27 +1,27 @@
 {
-  "czas_utc": "2026-12-20 18:30:25",
+  "czas_utc": "2026-12-20 19:21:43",
   "zrodla": {
     "ebay": {
-      "pobrane": 390,
-      "ze_zdjeciami": 390,
+      "pobrane": 387,
+      "ze_zdjeciami": 387,
       "nowe": 37,
-      "analiza_zdjec": 18,
+      "analiza_zdjec": 13,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/UeYAAeSwOgFrGqey/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 286,
-      "ze_zdjeciami": 286,
+      "pobrane": 287,
+      "ze_zdjeciami": 287,
       "nowe": 85,
-      "analiza_zdjec": 21,
+      "analiza_zdjec": 37,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0y0t31yinetl2-PL/image;s=1000x1000",
-      "pominiete": 12
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000",
+      "pominiete": 4
     },
     "allegro_lokalnie": {
       "pobrane": 218,
       "ze_zdjeciami": 206,
-      "nowe": 2,
+      "nowe": 5,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1eb8f5/0459abad464ca20bfc8c23827040"
