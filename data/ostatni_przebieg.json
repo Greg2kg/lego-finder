@@ -1,5 +1,5 @@
 {
-  "czas_utc": "2026-12-20 03:56:45",
+  "czas_utc": "2026-12-20 04:39:08",
   "zrodla": {
     "ebay": {
       "pobrane": 405,
@@ -10,12 +10,12 @@
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/wucAAeSwC3FrJ0RT/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 291,
-      "ze_zdjeciami": 289,
-      "nowe": 4,
+      "pobrane": 289,
+      "ze_zdjeciami": 287,
+      "nowe": 5,
       "analiza_zdjec": 2,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/bzvvfmgbtec1-PL/image;s=1000x1000"
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vjg9m0tezwin1-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 218,
@@ -36,8 +36,8 @@
   },
   "brickognize_wywolan": 2,
   "gemini_wywolan": 2,
-  "gemini_dzis": 14,
-  "powiadomien": 0,
+  "gemini_dzis": 16,
+  "powiadomien": 1,
   "ostrzezenia": [
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
