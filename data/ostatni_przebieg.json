@@ -1,26 +1,26 @@
 {
-  "czas_utc": "2026-12-21 18:13:49",
+  "czas_utc": "2026-12-21 19:08:14",
   "zrodla": {
     "ebay": {
-      "pobrane": 390,
-      "ze_zdjeciami": 390,
-      "nowe": 28,
+      "pobrane": 402,
+      "ze_zdjeciami": 402,
+      "nowe": 33,
       "analiza_zdjec": 14,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/VakAAeSwLcJrKVnK/s-l1600.jpg"
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/pnUAAeSwuuhrKSLm/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 308,
-      "ze_zdjeciami": 307,
-      "nowe": 95,
-      "analiza_zdjec": 37,
+      "pobrane": 265,
+      "ze_zdjeciami": 264,
+      "nowe": 63,
+      "analiza_zdjec": 16,
       "trafienia": 0,
       "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/r2it0nuhypxp3-PL/image;s=1000x1000",
-      "pominiete": 4
+      "pominiete": 3
     },
     "allegro_lokalnie": {
-      "pobrane": 220,
-      "ze_zdjeciami": 203,
+      "pobrane": 222,
+      "ze_zdjeciami": 205,
       "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
@@ -37,9 +37,10 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 159,
-  "powiadomien": 0,
+  "gemini_dzis": 174,
+  "powiadomien": 2,
   "ostrzezenia": [
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego mix' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+mix&sort_by=created_at%3Adesc; strona: 504 Server Error: Gateway Time-out for url: https://www.olx.pl/oferty/q-lego-mix/?search%5Border%5D=created_at%3Adesc)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
