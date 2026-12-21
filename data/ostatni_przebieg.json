@@ -1,28 +1,28 @@
 {
-  "czas_utc": "2026-12-21 12:34:56",
+  "czas_utc": "2026-12-21 13:47:29",
   "zrodla": {
     "ebay": {
-      "pobrane": 384,
-      "ze_zdjeciami": 384,
-      "nowe": 8,
-      "analiza_zdjec": 4,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/cSMAAeSwl75rKQ6W/s-l1600.jpg"
+      "pobrane": 390,
+      "ze_zdjeciami": 390,
+      "nowe": 16,
+      "analiza_zdjec": 8,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/I8gAAeSwz5FrKSUZ/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 290,
-      "ze_zdjeciami": 288,
-      "nowe": 84,
-      "analiza_zdjec": 30,
+      "pobrane": 288,
+      "ze_zdjeciami": 286,
+      "nowe": 79,
+      "analiza_zdjec": 23,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/pqrkf6e0loy73-PL/image;s=1000x1000",
-      "pominiete": 5
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/0y0t31yinetl2-PL/image;s=1000x1000",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 223,
       "ze_zdjeciami": 206,
-      "nowe": 0,
-      "analiza_zdjec": 0,
+      "nowe": 8,
+      "analiza_zdjec": 6,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e01c4/cc7525324aa2a47ca55a326f7f79"
     },
@@ -37,9 +37,12 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 79,
-  "powiadomien": 0,
+  "gemini_dzis": 94,
+  "powiadomien": 1,
   "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
