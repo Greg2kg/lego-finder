@@ -1,28 +1,27 @@
 {
-  "czas_utc": "2026-12-21 14:37:04",
+  "czas_utc": "2026-12-21 15:32:31",
   "zrodla": {
     "ebay": {
-      "pobrane": 393,
-      "ze_zdjeciami": 393,
-      "nowe": 4,
-      "analiza_zdjec": 2,
+      "pobrane": 388,
+      "ze_zdjeciami": 388,
+      "nowe": 13,
+      "analiza_zdjec": 4,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/I8gAAeSwz5FrKSUZ/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/mqUAAeSwjgxrJV5i/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 294,
-      "ze_zdjeciami": 293,
-      "nowe": 72,
-      "analiza_zdjec": 16,
-      "trafienia": 2,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
-      "pominiete": 6
+      "pobrane": 0,
+      "ze_zdjeciami": 0,
+      "nowe": 0,
+      "analiza_zdjec": 0,
+      "trafienia": 0,
+      "przyklad_zdjecia": ""
     },
     "allegro_lokalnie": {
       "pobrane": 222,
       "ze_zdjeciami": 205,
-      "nowe": 2,
-      "analiza_zdjec": 2,
+      "nowe": 1,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e302a/a565aa5844ab9a3e993c68d604b5"
     },
@@ -35,11 +34,19 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 53,
-  "gemini_wywolan": 15,
-  "gemini_dzis": 109,
-  "powiadomien": 2,
+  "brickognize_wywolan": 17,
+  "gemini_wywolan": 5,
+  "gemini_dzis": 114,
+  "powiadomien": 0,
   "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
+    "finder.sources.olx: OLX: błąd dla zapytania 'lego mix' (API: 403 Client Error: Forbidden for url: https://www.olx.pl/api/v1/offers/?offset=0&limit=40&query=lego+mix&sort_by=created_at%3Adesc; strona: 504 Server Error: Gateway Time-out for url: https://www.olx.pl/oferty/q-lego-mix/?search%5Border%5D=created_at%3Adesc)",
+    "finder.sources.olx: OLX: strona wyników dla 'klocki lego kg' bez ogłoszeń (zmiana strony lub blokada?)",
+    "finder.sources.olx: OLX: strona wyników dla 'lego luzem' bez ogłoszeń (zmiana strony lub blokada?)",
+    "finder.sources.olx: OLX: strona wyników dla 'lego minifigurki' bez ogłoszeń (zmiana strony lub blokada?)",
+    "finder.sources.olx: OLX: strona wyników dla 'lego figurki zestaw' bez ogłoszeń (zmiana strony lub blokada?)",
+    "finder.sources.olx: OLX: strona wyników dla 'lego star wars figurki' bez ogłoszeń (zmiana strony lub blokada?)",
+    "finder.sources.olx: OLX: strona wyników dla 'lego star wars mix' bez ogłoszeń (zmiana strony lub blokada?)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
