@@ -1,30 +1,31 @@
 {
-  "czas_utc": "2026-12-22 12:34:26",
+  "czas_utc": "2026-12-22 13:42:43",
   "zrodla": {
     "ebay": {
-      "pobrane": 380,
-      "ze_zdjeciami": 380,
-      "nowe": 9,
-      "analiza_zdjec": 4,
+      "pobrane": 363,
+      "ze_zdjeciami": 363,
+      "nowe": 29,
+      "analiza_zdjec": 9,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/1lIAAeSwE11rKlxj/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/QhgAAeSwd2NrKnjk/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 293,
-      "ze_zdjeciami": 291,
-      "nowe": 65,
-      "analiza_zdjec": 10,
+      "pobrane": 298,
+      "ze_zdjeciami": 297,
+      "nowe": 113,
+      "analiza_zdjec": 38,
       "trafienia": 1,
       "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
-      "pominiete": 1
+      "pominiete": 6
     },
     "allegro_lokalnie": {
-      "pobrane": 223,
-      "ze_zdjeciami": 209,
+      "pobrane": 222,
+      "ze_zdjeciami": 208,
       "nowe": 1,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e981d/edb7dce44ffa98de2b7bf53890d7"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e981d/edb7dce44ffa98de2b7bf53890d7",
+      "pominiete": 1
     },
     "vinted": {
       "pobrane": 0,
@@ -35,13 +36,12 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 48,
-  "gemini_wywolan": 14,
-  "gemini_dzis": 102,
+  "brickognize_wywolan": 60,
+  "gemini_wywolan": 15,
+  "gemini_dzis": 117,
   "powiadomien": 1,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-lite-latest: błąd 503",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
