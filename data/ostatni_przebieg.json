@@ -1,30 +1,29 @@
 {
-  "czas_utc": "2026-12-23 16:25:49",
+  "czas_utc": "2026-12-23 17:24:38",
   "zrodla": {
     "ebay": {
       "pobrane": 403,
       "ze_zdjeciami": 402,
-      "nowe": 17,
-      "analiza_zdjec": 7,
+      "nowe": 6,
+      "analiza_zdjec": 3,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/6L0AAeSwVA9rK-QV/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 287,
-      "ze_zdjeciami": 285,
-      "nowe": 68,
-      "analiza_zdjec": 32,
+      "pobrane": 281,
+      "ze_zdjeciami": 279,
+      "nowe": 79,
+      "analiza_zdjec": 42,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/vewg730ycep81-PL/image;s=1000x1000",
-      "pominiete": 7
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/lrqup4el59u22-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 216,
-      "ze_zdjeciami": 202,
-      "nowe": 10,
-      "analiza_zdjec": 3,
+      "pobrane": 215,
+      "ze_zdjeciami": 201,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e981d/edb7dce44ffa98de2b7bf53890d7"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e1267/59bd984443a6b0857cdd1cc16564"
     },
     "vinted": {
       "pobrane": 0,
@@ -37,7 +36,7 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 154,
+  "gemini_dzis": 169,
   "powiadomien": 0,
   "ostrzezenia": [
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
