@@ -1,22 +1,22 @@
 {
-  "czas_utc": "2026-12-23 19:18:19",
+  "czas_utc": "2026-12-23 20:01:07",
   "zrodla": {
     "ebay": {
-      "pobrane": 403,
-      "ze_zdjeciami": 402,
+      "pobrane": 417,
+      "ze_zdjeciami": 416,
       "nowe": 15,
-      "analiza_zdjec": 4,
+      "analiza_zdjec": 7,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/kiQAAeSwpwZrLBks/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/hIkAAeSwI2xrLArb/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 291,
-      "ze_zdjeciami": 289,
-      "nowe": 110,
-      "analiza_zdjec": 59,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
-      "pominiete": 2
+      "pobrane": 286,
+      "ze_zdjeciami": 283,
+      "nowe": 62,
+      "analiza_zdjec": 27,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/tahvkce7l62h1-PL/image;s=1000x1000",
+      "pominiete": 5
     },
     "allegro_lokalnie": {
       "pobrane": 215,
@@ -36,9 +36,9 @@
     }
   },
   "brickognize_wywolan": 60,
-  "gemini_wywolan": 15,
-  "gemini_dzis": 199,
-  "powiadomien": 1,
+  "gemini_wywolan": 1,
+  "gemini_dzis": 200,
+  "powiadomien": 0,
   "ostrzezenia": [
     "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego mix' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
     "finder.sources.vinted: Vinted: brak ogłoszeń dla 'klocki lego' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
