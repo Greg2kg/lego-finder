@@ -1,22 +1,22 @@
 {
-  "czas_utc": "2026-12-24 17:19:09",
+  "czas_utc": "2026-12-24 18:13:23",
   "zrodla": {
     "ebay": {
-      "pobrane": 390,
-      "ze_zdjeciami": 389,
-      "nowe": 7,
-      "analiza_zdjec": 4,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/Tq0AAeSwtxRrLTS-/s-l1600.jpg"
+      "pobrane": 391,
+      "ze_zdjeciami": 390,
+      "nowe": 4,
+      "analiza_zdjec": 3,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/Uh4AAeSwK-FrLVi0/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 297,
-      "ze_zdjeciami": 296,
-      "nowe": 46,
-      "analiza_zdjec": 15,
-      "trafienia": 3,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5spkr3r720081-PL/image;s=1000x1000",
-      "pominiete": 2
+      "pobrane": 291,
+      "ze_zdjeciami": 290,
+      "nowe": 78,
+      "analiza_zdjec": 42,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/q3bao8w3qa9f3-PL/image;s=1000x1000;r=90",
+      "pominiete": 1
     },
     "allegro_lokalnie": {
       "pobrane": 215,
@@ -37,8 +37,8 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 177,
-  "powiadomien": 4,
+  "gemini_dzis": 192,
+  "powiadomien": 1,
   "ostrzezenia": [
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
