@@ -1,27 +1,26 @@
 {
-  "czas_utc": "2026-12-26 15:11:47",
+  "czas_utc": "2026-12-26 15:50:16",
   "zrodla": {
     "ebay": {
-      "pobrane": 367,
-      "ze_zdjeciami": 367,
-      "nowe": 11,
-      "analiza_zdjec": 7,
+      "pobrane": 371,
+      "ze_zdjeciami": 371,
+      "nowe": 10,
+      "analiza_zdjec": 6,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/if4AAeSwrBVrL8wQ/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/jdAAAeSw6KprL9yf/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 285,
-      "ze_zdjeciami": 284,
-      "nowe": 46,
-      "analiza_zdjec": 20,
+      "pobrane": 282,
+      "ze_zdjeciami": 281,
+      "nowe": 42,
+      "analiza_zdjec": 16,
       "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/q3bao8w3qa9f3-PL/image;s=1000x1000;r=90",
-      "pominiete": 4
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/q3bao8w3qa9f3-PL/image;s=1000x1000;r=90"
     },
     "allegro_lokalnie": {
-      "pobrane": 210,
-      "ze_zdjeciami": 197,
-      "nowe": 1,
+      "pobrane": 211,
+      "ze_zdjeciami": 198,
+      "nowe": 0,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1eaf24/69d6ac054e91b5ac5a5ff62c2050"
@@ -37,14 +36,9 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 158,
+  "gemini_dzis": 173,
   "powiadomien": 1,
   "ostrzezenia": [
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego mix' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'klocki lego' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego minifigurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego figurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego kg' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
-    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego star wars figurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)"
+    "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
