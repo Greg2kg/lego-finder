@@ -1,21 +1,21 @@
 {
-  "czas_utc": "2026-12-26 10:56:26",
+  "czas_utc": "2026-12-26 11:37:30",
   "zrodla": {
     "ebay": {
-      "pobrane": 372,
-      "ze_zdjeciami": 372,
-      "nowe": 18,
-      "analiza_zdjec": 8,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/yAQAAeSw6TRrFXj2/s-l1600.jpg"
+      "pobrane": 363,
+      "ze_zdjeciami": 363,
+      "nowe": 20,
+      "analiza_zdjec": 3,
+      "trafienia": 0,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/fukAAeSw9gRrL6OQ/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 292,
-      "ze_zdjeciami": 291,
-      "nowe": 125,
-      "analiza_zdjec": 1,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/n5k4gk8w25qo-PL/image;s=1000x1000"
+      "pobrane": 279,
+      "ze_zdjeciami": 278,
+      "nowe": 116,
+      "analiza_zdjec": 6,
+      "trafienia": 1,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/8yvnqj5a8pz8-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
       "pobrane": 214,
@@ -34,11 +34,14 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 24,
+  "brickognize_wywolan": 25,
   "gemini_wywolan": 9,
-  "gemini_dzis": 74,
+  "gemini_dzis": 83,
   "powiadomien": 1,
   "ostrzezenia": [
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd 503",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
