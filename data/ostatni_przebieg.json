@@ -1,30 +1,30 @@
 {
-  "czas_utc": "2026-12-27 07:35:28",
+  "czas_utc": "2026-12-27 08:37:28",
   "zrodla": {
     "ebay": {
       "pobrane": 355,
       "ze_zdjeciami": 355,
-      "nowe": 7,
-      "analiza_zdjec": 6,
+      "nowe": 1,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/cRgAAOSwlxZoWtN3/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 284,
-      "ze_zdjeciami": 280,
-      "nowe": 31,
+      "pobrane": 288,
+      "ze_zdjeciami": 284,
+      "nowe": 35,
       "analiza_zdjec": 8,
-      "trafienia": 1,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/q3bao8w3qa9f3-PL/image;s=1000x1000;r=90",
-      "pominiete": 1
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/qfxfpjpztapa2-PL/image;s=1000x1000",
+      "pominiete": 3
     },
     "allegro_lokalnie": {
-      "pobrane": 213,
-      "ze_zdjeciami": 200,
-      "nowe": 0,
+      "pobrane": 214,
+      "ze_zdjeciami": 201,
+      "nowe": 3,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://a.allegroimg.com/original/1e5d53/43914e4f4bf38d36df4ff627981c"
+      "przyklad_zdjecia": "https://a.allegroimg.com/original/1ec085/40ad8d564ab0b28a7c4396c311f4"
     },
     "vinted": {
       "pobrane": 0,
@@ -35,11 +35,20 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 45,
-  "gemini_wywolan": 14,
-  "gemini_dzis": 38,
-  "powiadomien": 1,
+  "brickognize_wywolan": 28,
+  "gemini_wywolan": 8,
+  "gemini_dzis": 46,
+  "powiadomien": 2,
   "ostrzezenia": [
-    "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego mix' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'klocki lego' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego minifigurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego figurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego kg' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)",
+    "finder.sources.vinted: Vinted: brak ogłoszeń dla 'lego star wars figurki' (API: 404 https://www.vinted.pl/api/v2/catalog/items; strona katalogu pusta)"
   ]
 }
