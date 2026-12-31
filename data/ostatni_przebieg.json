@@ -1,26 +1,27 @@
 {
-  "czas_utc": "2026-12-31 09:56:55",
+  "czas_utc": "2026-12-31 10:53:21",
   "zrodla": {
     "ebay": {
-      "pobrane": 381,
-      "ze_zdjeciami": 381,
-      "nowe": 8,
-      "analiza_zdjec": 6,
+      "pobrane": 385,
+      "ze_zdjeciami": 385,
+      "nowe": 19,
+      "analiza_zdjec": 12,
       "trafienia": 0,
       "przyklad_zdjecia": "https://i.ebayimg.com/images/g/rFUAAeSwb5hrHn2Y/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 288,
-      "ze_zdjeciami": 285,
-      "nowe": 93,
-      "analiza_zdjec": 6,
+      "pobrane": 289,
+      "ze_zdjeciami": 288,
+      "nowe": 97,
+      "analiza_zdjec": 60,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/r2it0nuhypxp3-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/5xufl931dn0h3-PL/image;s=1000x1000",
+      "pominiete": 2
     },
     "allegro_lokalnie": {
       "pobrane": 221,
       "ze_zdjeciami": 202,
-      "nowe": 11,
+      "nowe": 12,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e4d9b/860573334454981893c846cd2b36"
@@ -34,13 +35,12 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 33,
-  "gemini_wywolan": 12,
-  "gemini_dzis": 72,
+  "brickognize_wywolan": 60,
+  "gemini_wywolan": 15,
+  "gemini_dzis": 87,
   "powiadomien": 0,
   "ostrzezenia": [
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd 503",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
