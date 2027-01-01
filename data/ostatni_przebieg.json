@@ -1,28 +1,28 @@
 {
-  "czas_utc": "2027-01-01 12:18:09",
+  "czas_utc": "2027-01-01 13:18:55",
   "zrodla": {
     "ebay": {
-      "pobrane": 350,
-      "ze_zdjeciami": 349,
-      "nowe": 53,
-      "analiza_zdjec": 23,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/RA0AAeSwX~FrN5Tj/s-l1600.jpg"
+      "pobrane": 357,
+      "ze_zdjeciami": 356,
+      "nowe": 68,
+      "analiza_zdjec": 17,
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/QS4AAeSwJT9rN6OI/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 281,
-      "ze_zdjeciami": 280,
-      "nowe": 126,
-      "analiza_zdjec": 53,
+      "pobrane": 272,
+      "ze_zdjeciami": 271,
+      "nowe": 77,
+      "analiza_zdjec": 21,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/4ormk8solrg42-PL/image;s=1000x1000",
-      "pominiete": 8
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/s7us3tcnon6m3-PL/image;s=1000x1000",
+      "pominiete": 3
     },
     "allegro_lokalnie": {
       "pobrane": 221,
       "ze_zdjeciami": 201,
-      "nowe": 5,
-      "analiza_zdjec": 1,
+      "nowe": 0,
+      "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e6aa7/b40f14e64f318acfd34c0f25c041"
     },
@@ -37,11 +37,13 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 128,
-  "powiadomien": 0,
+  "gemini_dzis": 143,
+  "powiadomien": 2,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/j3jk7vnj0z7j-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/j3jk7vnj0z7j-PL/image",
+    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/gjio2jcwird6-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/gjio2jcwird6-PL/image",
+    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/t2srha9ybovx2-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/t2srha9ybovx2-PL/image",
+    "finder.http: Nie pobrano zdjęcia https://ireland.apollo.olxcdn.com:443/v1/files/h527st8qinx62-PL/image;s=1000x1000: 404 Client Error: Not Found for url: https://ireland.apollo.olxcdn.com:443/v1/files/h527st8qinx62-PL/image",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
