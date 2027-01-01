@@ -1,26 +1,26 @@
 {
-  "czas_utc": "2027-01-01 15:11:21",
+  "czas_utc": "2027-01-01 16:07:23",
   "zrodla": {
     "ebay": {
-      "pobrane": 370,
-      "ze_zdjeciami": 369,
-      "nowe": 120,
-      "analiza_zdjec": 40,
-      "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/yAQAAeSw6TRrFXj2/s-l1600.jpg"
+      "pobrane": 372,
+      "ze_zdjeciami": 371,
+      "nowe": 87,
+      "analiza_zdjec": 52,
+      "trafienia": 2,
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/U60AAeSwg8RrN7-z/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 277,
-      "ze_zdjeciami": 277,
-      "nowe": 78,
+      "pobrane": 287,
+      "ze_zdjeciami": 285,
+      "nowe": 120,
       "analiza_zdjec": 0,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/cntrmcf86uel1-PL/image;s=1000x1000"
+      "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/ngmlhkyd13og-PL/image;s=1000x1000"
     },
     "allegro_lokalnie": {
-      "pobrane": 221,
-      "ze_zdjeciami": 201,
-      "nowe": 1,
+      "pobrane": 218,
+      "ze_zdjeciami": 198,
+      "nowe": 13,
       "analiza_zdjec": 0,
       "trafienia": 0,
       "przyklad_zdjecia": "https://a.allegroimg.com/original/1e6aa7/b40f14e64f318acfd34c0f25c041"
@@ -36,10 +36,9 @@
   },
   "brickognize_wywolan": 60,
   "gemini_wywolan": 15,
-  "gemini_dzis": 173,
-  "powiadomien": 0,
+  "gemini_dzis": 188,
+  "powiadomien": 2,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
