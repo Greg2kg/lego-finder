@@ -1,19 +1,19 @@
 {
-  "czas_utc": "2027-01-01 04:59:16",
+  "czas_utc": "2027-01-01 05:57:39",
   "zrodla": {
     "ebay": {
-      "pobrane": 379,
-      "ze_zdjeciami": 379,
-      "nowe": 11,
-      "analiza_zdjec": 8,
+      "pobrane": 381,
+      "ze_zdjeciami": 381,
+      "nowe": 13,
+      "analiza_zdjec": 10,
       "trafienia": 0,
-      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/nPIAAeSwpttrNxQ7/s-l1600.jpg"
+      "przyklad_zdjecia": "https://i.ebayimg.com/images/g/GcMAAeSwsxtrNzf2/s-l1600.jpg"
     },
     "olx": {
-      "pobrane": 291,
-      "ze_zdjeciami": 290,
-      "nowe": 3,
-      "analiza_zdjec": 0,
+      "pobrane": 296,
+      "ze_zdjeciami": 294,
+      "nowe": 10,
+      "analiza_zdjec": 1,
       "trafienia": 0,
       "przyklad_zdjecia": "https://ireland.apollo.olxcdn.com:443/v1/files/hnphhxok80ox1-PL/image;s=1000x1000"
     },
@@ -34,12 +34,11 @@
       "przyklad_zdjecia": ""
     }
   },
-  "brickognize_wywolan": 11,
-  "gemini_wywolan": 8,
-  "gemini_dzis": 53,
+  "brickognize_wywolan": 13,
+  "gemini_wywolan": 11,
+  "gemini_dzis": 64,
   "powiadomien": 0,
   "ostrzezenia": [
-    "finder.vision: Gemini gemini-flash-latest: błąd połączenia: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
     "finder.sources.vinted: Vinted: nie udało się otworzyć strony głównej: 403 Client Error: Forbidden for url: https://www.vinted.pl/"
   ]
 }
